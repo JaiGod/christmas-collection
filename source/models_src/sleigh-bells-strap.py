@@ -6,7 +6,7 @@ import math, bmesh
 import bpy
 import xk
 
-META = dict(name="Sleigh Bells Strap", category="Bells", real_size="approx. 405 mm long x 50 mm wide strap, 38 mm (1-1/2 in) bells",
+META = dict(name="Sleigh Bells Strap", category="Bells", real_size="approx. 450 mm long overall (incl. 49 mm ring) x 38 mm wide strap, 38 mm (1-1/2 in) bells",
             description="Harness-leather strap with six solid brass crotal sleigh bells (dumbbell slot, seam, iron pellet), "
                         "stitched edges, folded loop around a brass hanging ring closed with two rivets.",
             reference="Weaver Leather #120 sleigh bell strap (1-1/2 in W) and antique harness sleigh-bell straps")
@@ -93,7 +93,7 @@ def make_bell(brass, iron):
 
 
 def build():
-    leather = xk.mat("Harness leather", (0.11, 0.045, 0.02), rough=0.5, coat=0.1)
+    leather = xk.mat("Harness leather", (0.075, 0.03, 0.014), rough=0.5, coat=0.1)
     thread = xk.mat("Waxed linen thread", (0.62, 0.5, 0.32), rough=0.6)
     brass = xk.mat("Polished brass", (0.82, 0.62, 0.3), rough=0.22, metal=1.0)
     iron = xk.mat("Iron pellet", (0.12, 0.11, 0.1), rough=0.6, metal=0.8)

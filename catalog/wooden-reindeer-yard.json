@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-reindeer-yard",
+ "name": "Rustic Birch Log Yard Reindeer",
+ "category": "Outdoor Decor",
+ "real_size": "~1.0 m tall to antler tips, 72 cm long, body log 55 cm x 15 cm dia",
+ "description": "Handmade-style reindeer of white birch logs: log body, branch legs, angled neck, saw-cut head, forked twig antlers and tail; end grain shows growth rings.",
+ "reference": "Handmade birch log reindeer yard decorations (retail 'Dasher' log reindeer, B&Q log reindeer, eHow birch reindeer build guide)",
+ "dims_m": [
+  0.8342,
+  0.2954,
+  1.0637
+ ],
+ "tris": 4128,
+ "objects": 19,
+ "glb": "models/wooden-reindeer-yard.glb",
+ "thumb": "thumbs/wooden-reindeer-yard.jpg",
+ "blend": "blend/wooden-reindeer-yard.blend"
+}

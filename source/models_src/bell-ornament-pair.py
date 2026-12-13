@@ -7,7 +7,7 @@ import bpy
 from mathutils import Vector, Matrix
 import xk
 
-META = dict(name="Gold Bell Ornament Pair", category="Bells", real_size="approx. 135 mm wide x 245 mm tall, bells 72 mm tall / 64 mm mouth",
+META = dict(name="Gold Bell Ornament Pair", category="Bells", real_size="approx. 150 mm wide x 196 mm tall, bells 72 mm tall / 64 mm mouth",
             description="Two gold metal bells with clappers hanging at staggered heights from gathered red velvet ribbons, "
                         "tied with a two-loop velvet bow with swallowtail ends, three spiny holly leaves and red berries.",
             reference="Traditional twin gold bell door / tree hanger with velvet bow and holly sprig")

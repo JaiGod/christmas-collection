@@ -1,0 +1,18 @@
+{
+ "slug": "roast-turkey-platter",
+ "name": "Roast Turkey Platter",
+ "category": "Christmas Food",
+ "real_size": "Turkey approx. 38 x 25 x 17 cm (12-14 lb bird) on a 56 x 42 cm oval platter",
+ "description": "Golden roast turkey, breast up, with crisp mottled skin, a shallow breastbone groove, plump thighs, drumsticks trussed with butcher's twine over the cavity, wings tucked, on a white porcelain platter garnished with rosemary, sage and cranberries.",
+ "reference": "Whole roast turkey (12-14 lb) trussed for roasting; 22 in oval porcelain turkey platter",
+ "dims_m": [
+  0.5606,
+  0.4317,
+  0.1732
+ ],
+ "tris": 72304,
+ "objects": 33,
+ "glb": "models/roast-turkey-platter.glb",
+ "thumb": "thumbs/roast-turkey-platter.jpg",
+ "blend": "blend/roast-turkey-platter.blend"
+}

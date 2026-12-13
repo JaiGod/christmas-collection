@@ -1,0 +1,18 @@
+{
+ "slug": "pine-garland-swag",
+ "name": "Pine Garland Swag",
+ "category": "Wreaths & Garlands",
+ "real_size": "1.83 m (6 ft) garland, ~24 cm thick; 1.2 m swag span, ~1.5 m overall width",
+ "description": "Mantel-length white pine garland hung in a swag with dropped tails, wired red-and-gold ribbon, warm mini lights and long white-pine cones.",
+ "reference": "6 ft x 9-10 in pine mantel garland with ~35 warm-white mini lights; Eastern white pine (5 needles per bundle, 7-12 cm), 2.5 in wired ribbon, 10-15 cm white-pine cones",
+ "dims_m": [
+  1.607,
+  0.3341,
+  0.4915
+ ],
+ "tris": 111524,
+ "objects": 5,
+ "glb": "models/pine-garland-swag.glb",
+ "thumb": "thumbs/pine-garland-swag.jpg",
+ "blend": "blend/pine-garland-swag.blend"
+}

@@ -46,8 +46,8 @@ def wood_tex(n=256):
 
 
 # ------------------------------------------------------------------ helpers
-def box(name, c, s, m, bev=0.0008):
-    o = xk.prim("cube", name, m, loc=c, scale=(s[0] / 2, s[1] / 2, s[2] / 2))
+def box(name, c, s, m, bev=0.0008, rot=(0, 0, 0)):
+    o = xk.prim("cube", name, m, loc=c, rot=rot, scale=(s[0] / 2, s[1] / 2, s[2] / 2))
     apply_tf(o)
     if bev: xk.bevel(o, bev, 2)
     return o
@@ -215,17 +215,6 @@ def build():
         box("Valance", (0.025, s * 0.0455, FP - 0.004), (0.225, 0.0025, 0.008), mt["red"], 0.0005)
     box("BufferBeam", (0.135, 0, FP - 0.006), (0.010, 0.094, 0.022), mt["red"])
     box("RearBeam", (-0.0875, 0, FP - 0.006), (0.009, 0.094, 0.022), mt["red"])
-    # splashers over drivers
-    for s in (-1, 1):
-        for ax in AX:
-            sp = xk.lathe("Splasher", [(DR + 0.0040, -0.0045), (DR + 0.0065, -0.0045), (DR + 0.0065, 0.0045), (DR + 0.0040, 0.0045), (DR + 0.0040, -0.0045)],
-                          mt["red"], segments=48, cap=False)
-            sp.rotation_euler = (math.pi / 2, 0, 0); sp.location = (ax, s * WY, AZ)
-            apply_tf(sp)
-            bm = bmesh.new(); bm.from_mesh(sp.data)
-            bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z < FP + 0.001], context='VERTS')
-            bm.to_mesh(sp.data); bm.free()
-
     # pilot (cowcatcher): slats from beam down/forward to a point
     for i in range(9):
         y = (i - 4) * 0.0095
@@ -262,10 +251,10 @@ def build():
     box("Saddle", (0.110, 0, FP + 0.012), (0.034, 0.050, 0.020), mt["black"])
     # stack (flared, diamond-toy style), dome, sand dome, bell, headlamp, whistle
     stz = BZ + SR - 0.002
-    xk.lathe("Stack", [(0.0135, stz - 0.004), (0.0135, stz + 0.004), (0.0105, stz + 0.010), (0.0100, stz + 0.026),
+    stk = xk.lathe("Stack", [(0.0135, stz - 0.004), (0.0135, stz + 0.004), (0.0105, stz + 0.010), (0.0100, stz + 0.026),
                        (0.0150, stz + 0.040), (0.0185, stz + 0.046), (0.0185, stz + 0.049), (0.0160, stz + 0.049),
                        (0.0128, stz + 0.044), (0.0085, stz + 0.040), (0.0085, stz + 0.020)], mt["black"], segments=48, cap=False)
-    bpy.context.active_object.location.x = 0.106
+    stk.location.x = 0.106
     xk.lathe("StackCap", [(0.0186, stz + 0.0465), (0.0193, stz + 0.0470), (0.0193, stz + 0.0490), (0.0180, stz + 0.0495)], mt["brass"], segments=48, cap=False).location.x = 0.106
     dz0 = BZ + BR - 0.004
     for (dx, rr, hh, m_) in ((0.030, 0.0145, 0.022, mt["brass"]), (-0.012, 0.0105, 0.014, mt["green"])):
@@ -305,8 +294,8 @@ def build():
         # slide bar above crosshead
         box("SlideBar", (0.066, s * CY, CZ + 0.006), (0.034, 0.003, 0.0025), mt["steel"], 0.0003)
         # rods: crank pin on rear & front drivers (same phase on one side)
-        pr = crank_world(AX[1], AZ, ang[s], CR, -s)
-        pf = crank_world(AX[0], AZ, ang[s], CR, -s)
+        pr = crank_world(AX[1], AZ, ang[s], CR, s)
+        pf = crank_world(AX[0], AZ, ang[s], CR, s)
         ycr = s * (WY + WW / 2 + 0.0055)
         bar("CouplingRod", pr, pf, 0.0045, 0.0022, ycr, mt["steel"], boss=0.0042)
         L = 0.088
@@ -407,8 +396,8 @@ def build():
         box("TankPanel", (TX - 0.002, s * 0.0432, (tz0 + tz1) / 2), (TL - 0.024, 0.0008, tz1 - tz0 - 0.016), mt["red"], 0.0003)
         box("TankPanelIn", (TX - 0.002, s * 0.0436, (tz0 + tz1) / 2), (TL - 0.030, 0.0008, tz1 - tz0 - 0.022), mt["green"], 0.0003)
         # coal flare
-        fl = box("CoalFlare", (TX + 0.012, s * 0.0455, tz1 + 0.006), (TL - 0.030, 0.002, 0.012), mt["green"], 0.0004)
-        fl.rotation_euler = (s * math.radians(14), 0, 0); fl.location = (0, s * 0.0, 0)
+        box("CoalFlare", (TX + 0.012, s * 0.0445, tz1 + 0.0058), (TL - 0.030, 0.002, 0.012), mt["green"], 0.0004,
+            rot=(-s * math.radians(14), 0, 0))
     box("CoalBoardF", (TX + TL / 2 - 0.004, 0, tz1 + 0.003), (0.003, 0.086, 0.006), mt["green"], 0.0004)
     box("CoalBoardR", (TX - 0.018, 0, tz1 + 0.006), (0.003, 0.090, 0.012), mt["green"], 0.0004)
     box("TopBead", (TX - 0.002, 0, tz1 + 0.0005), (TL - 0.004, 0.088, 0.0015), mt["brass"], 0.0003)
@@ -432,8 +421,6 @@ def build():
             bm.faces.new((grid[i][j], grid[i + 1][j], grid[i + 1][j + 1], grid[i][j + 1]))
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     coal = xk.from_bmesh("Coal", bm, mt["coal"], smooth=False)
-    for f in coal.data.polygons:
-        if f.normal.z < 0: f.flip() if hasattr(f, "flip") else None
     # lumps
     for k in range(40):
         u, v = random.uniform(0.15, 0.85), random.uniform(0.15, 0.85)

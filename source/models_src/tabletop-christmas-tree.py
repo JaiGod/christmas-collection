@@ -16,6 +16,8 @@ META = dict(name="Tabletop Christmas Tree", category="Trees & Greenery",
                       "and real Fraser/Nordmann fir branch structure")
 
 RNG = np.random.default_rng(2024)
+TARGET_NEEDLES = 32000
+NPER = 3
 
 
 # ------------------------------------------------------------------ helpers
@@ -71,7 +73,7 @@ def _burlap_tex(n=512, threads=48, seed=5):
     top = np.where(over, prof_v, prof_h); other = np.where(over, prof_h, prof_v)
     lum = np.maximum(top, other * 0.75)
     gap = lum < 0.18
-    base = np.array([0.42, 0.29, 0.15])
+    base = np.array([0.40, 0.30, 0.18])
     tone = 0.85 + 0.25 * rng.random((threads, threads))[IY, IX]
     img = np.zeros((n, n, 4), np.float32)
     img[..., :3] = base * (0.35 + 0.75 * lum[..., None]) * tone[..., None]
@@ -119,15 +121,13 @@ def _needles_on(P, spacing, length, young):
     frac = s / d[-1]
     L = length * (1 - 0.45 * frac ** 3)          # shorter needles towards the bud at the tip
     dirs, bases, lens, tipf = [], [], [], []
-    for sg in (-1, 1):
-        beta = np.radians(62 + RNG.normal(0, 6, len(s)))
-        gam = np.radians(18 + RNG.normal(0, 7, len(s)))
-        dv = _norm(np.cos(beta)[:, None] * T + sg * np.sin(beta)[:, None] * side + np.tan(gam)[:, None] * nrm)
+    # needles spiral all round the twig (as on PE/fir tips) but swept up off the underside
+    for q in range(NPER):
+        roll = np.radians(RNG.uniform(-115, 115, len(s)))
+        beta = np.radians(52 + RNG.normal(0, 9, len(s)))
+        rad = np.cos(roll)[:, None] * nrm + np.sin(roll)[:, None] * side
+        dv = _norm(np.cos(beta)[:, None] * T + np.sin(beta)[:, None] * rad + 0.15 * nrm)
         dirs.append(dv); bases.append(pts); lens.append(L * RNG.uniform(0.85, 1.1, len(s))); tipf.append(frac)
-    k = RNG.random(len(s)) < 0.45                  # upper-row needles laid forward over the twig
-    if k.any():
-        dv = _norm(0.75 * T[k] + 0.55 * nrm[k] + RNG.normal(0, 0.25, (k.sum(), 1)) * side[k])
-        dirs.append(dv); bases.append(pts[k]); lens.append(L[k] * 0.8); tipf.append(frac[k])
     return np.concatenate(dirs), np.concatenate(bases), np.concatenate(lens), np.concatenate(tipf)
 
 
@@ -136,15 +136,16 @@ def _needle_mesh(D, B, L, tipf, young_mask):
     up = np.array([0, 0, 1.0])
     w = _norm(np.cross(D, up)); w[np.linalg.norm(w, axis=1) < 1e-6] = [1, 0, 0]
     t = _norm(np.cross(w, D))
-    hw, ht = 0.00068, 0.00032
+    hw, ht = 0.00115, 0.00035
     v0 = B + w * hw - t * ht; v1 = B - w * hw - t * ht; v2 = B + t * ht
     v3 = B + D * L[:, None]
     V = np.stack([v0, v1, v2, v3], 1).reshape(-1, 3)
     base = np.arange(n) * 4
+    # 3-sided pyramid; its base face sits buried in the twig so it is omitted
     F = np.stack([np.stack([base, base + 1, base + 3], 1), np.stack([base + 1, base + 2, base + 3], 1),
-                  np.stack([base + 2, base, base + 3], 1), np.stack([base, base + 2, base + 1], 1)], 1).reshape(-1, 3)
+                  np.stack([base + 2, base, base + 3], 1)], 1).reshape(-1, 3)
     # colour: dark fir green, silvery-blue underside hint, fresh lighter green near branch tips
-    dark = np.array([0.010, 0.040, 0.016]); mid = np.array([0.018, 0.070, 0.024]); fresh = np.array([0.05, 0.13, 0.035])
+    dark = np.array([0.006, 0.028, 0.011]); mid = np.array([0.012, 0.052, 0.018]); fresh = np.array([0.035, 0.10, 0.026])
     tone = RNG.random(n)
     c = dark + (mid - dark) * tone[:, None]
     yk = np.clip((tipf - 0.75) / 0.25, 0, 1) * young_mask
@@ -158,7 +159,7 @@ def _needle_mesh(D, B, L, tipf, young_mask):
 def build():
     # ---------------- burlap sack pot
     burlap = xk.image_mat("Burlap jute", _burlap_tex(), rough=0.95)
-    seg = 160
+    seg = 112
     prof = [(0.0, 0.0), (0.098, 0.0), (0.110, 0.006), (0.115, 0.03), (0.116, 0.08), (0.113, 0.13), (0.100, 0.165),
             (0.075, 0.185), (0.058, 0.196), (0.056, 0.203), (0.066, 0.215), (0.082, 0.232), (0.092, 0.245),
             (0.091, 0.249), (0.080, 0.243), (0.060, 0.228), (0.035, 0.214), (0.016, 0.208)]
@@ -216,7 +217,7 @@ def build():
     Vs, Fs, Cs = [], [], []; voff = 0
     ND, NB, NL, NT, NY = [], [], [], [], []
     stem_col = np.array([0.075, 0.05, 0.025])
-    tips = []
+    tips = []; polys = []
     whorls = 12
     zw = np.linspace(0.255, 0.78, whorls)
     for wi, z in enumerate(zw):
@@ -238,11 +239,10 @@ def build():
             v, f = _stem_tube(P, 0.0032 - 0.0015 * h, 0.0009)
             Vs.append(v); Fs.append(np.array(f, dtype=object)); Cs.append(np.tile(stem_col, (len(v), 1)));
             Fs[-1] = [tuple(i + voff for i in ff) for ff in f]; voff += len(v)
-            r = _needles_on(P, 0.0036, 0.019, True)
-            if r: ND.append(r[0]); NB.append(r[1]); NL.append(r[2]); NT.append(r[3]); NY.append(np.ones(len(r[0])))
-            tips.append((P[-2], phi, h))
+            polys.append((P, 0.027))
+            tips.append((P[5], phi, h))
             # alternating side branchlets in the plane of the frond
-            nside = max(2, int(L / 0.028))
+            nside = max(2, int(L / 0.024))
             for k in range(nside):
                 s0 = 0.12 + 0.72 * k / max(1, nside - 1)
                 sg = 1 if k % 2 == 0 else -1
@@ -253,25 +253,28 @@ def build():
                 sd = _norm(np.cross(ez, Tm))
                 ln = (0.42 * L * (1 - s0) + 0.025) * RNG.uniform(0.85, 1.1)
                 dvec = _norm(Tm * 0.75 + sd * sg * 0.7)
-                q = np.linspace(0, 1, 4)
+                q = np.linspace(0, 1, 3)
                 Q = b0 + dvec * (ln * q)[:, None] + ez * (ln * (0.10 * q - 0.12 * q ** 2) + 0.02 * ln * q)[:, None]
                 v, f = _stem_tube(Q, 0.0013, 0.0006, sides=3)
                 Vs.append(v); Cs.append(np.tile(stem_col, (len(v), 1)))
                 Fs[-1:] = Fs[-1:]
                 Fs.append([tuple(i + voff for i in ff) for ff in f]); voff += len(v)
-                r = _needles_on(Q, 0.0042, 0.017, True)
-                if r: ND.append(r[0]); NB.append(r[1]); NL.append(r[2]); NT.append(r[3]); NY.append(np.ones(len(r[0])))
+                polys.append((Q, 0.024))
     # leader with its own needles
     Ld = np.array([[0, 0, zw[-1]], [0.001, 0, 0.80], [0, 0.001, ZTOP + 0.015]])
-    r = _needles_on(np.array([Ld[0], (Ld[0] + Ld[2]) / 2, Ld[2]]), 0.004, 0.016, True)
-    if r:
-        ND.append(r[0]); NB.append(r[1]); NL.append(r[2]); NT.append(r[3]); NY.append(np.ones(len(r[0])))
+    polys.append((np.array([Ld[0], (Ld[0] + Ld[2]) / 2, Ld[2]]), 0.018))
+    tot = sum(np.linalg.norm(np.diff(P, axis=0), axis=1).sum() for P, _ in polys)
+    spacing = tot * NPER / TARGET_NEEDLES
+    for P, ln in polys:
+        r = _needles_on(P, spacing, ln, True)
+        if r: ND.append(r[0]); NB.append(r[1]); NL.append(r[2]); NT.append(r[3]); NY.append(np.ones(len(r[0])))
+    print("FOLIAGE stems", len(polys), "len", round(tot, 2), "spacing", round(spacing, 4))
     stemsV = np.concatenate(Vs); stemsF = [f for ff in Fs for f in ff]; stemsC = np.c_[np.concatenate(Cs), np.ones(len(stemsV))]
     D = np.concatenate(ND); B = np.concatenate(NB); L = np.concatenate(NL); TF = np.concatenate(NT); Y = np.concatenate(NY)
     Vn, Fn, Cn = _needle_mesh(D, B, L, TF, Y * (RNG.random(len(D)) < 0.7))
     allV = np.concatenate([stemsV, Vn]); allC = np.concatenate([stemsC, Cn])
     allF = stemsF + [tuple(int(i) + len(stemsV) for i in f) for f in Fn]
-    fol = _vcol_mat("Fir foliage", rough=0.55, sheen=0.15)
+    fol = _vcol_mat("Fir foliage", rough=0.5)
     _mesh("Fir_foliage", allV, allF, fol, cols=allC, smooth=False)
 
     # ---------------- glass baubles on wire hooks
@@ -282,11 +285,11 @@ def build():
     hook = xk.mat("Hook wire", (0.6, 0.6, 0.58), rough=0.3, metal=1.0)
     srcs = {}
     for nm, m in glass.items():
-        R = 0.03
-        pr = [(0, 0)] + [(R * math.cos(-math.pi / 2 + math.pi * i / 32 * 0.95), R + R * math.sin(-math.pi / 2 + math.pi * i / 32 * 0.95)) for i in range(1, 33)]
+        R = 0.026
+        pr = [(0, 0)] + [(R * math.cos(-math.pi / 2 + math.pi * i / 18 * 0.95), R + R * math.sin(-math.pi / 2 + math.pi * i / 18 * 0.95)) for i in range(1, 19)]
         top = pr[-1][1]; pr += [(0.0065, top + 0.003), (0, top + 0.003)]
-        srcs[nm] = xk.lathe("_b_" + nm, pr, m, segments=40)
-    cap = xk.lathe("_cap", [(0.0085, 0.057), (0.0085, 0.0625), (0.0045, 0.064), (0, 0.064)], capm, segments=24)
+        srcs[nm] = xk.lathe("_b_" + nm, pr, m, segments=28)
+    cap = xk.lathe("_cap", [(0.0075, 0.0495), (0.0075, 0.0545), (0.004, 0.0558), (0, 0.0558)], capm, segments=24)
     # pick well-spread branch tips (not the top 2 whorls), favour every tier & all directions
     cand = [t for t in tips if t[2] < 0.8]
     order = RNG.permutation(len(cand))
@@ -295,18 +298,18 @@ def build():
         p, phi, h = cand[i]
         if all(np.linalg.norm(p - c[0]) > 0.11 for c in chosen):
             chosen.append(cand[i])
-        if len(chosen) >= 20: break
+        if len(chosen) >= 16: break
     names = list(srcs)
     for n, (p, phi, h) in enumerate(chosen):
-        hang = 0.022
+        hang = 0.010
         top = np.array(p) + np.array([0, 0, -0.004])
-        bz = top[2] - hang - 0.064
+        bz = top[2] - hang - 0.0555
         b = np.array([top[0], top[1], bz])
         nm = names[n % 3]
         xk.dup(srcs[nm], loc=tuple(b), rot=(0, 0, RNG.uniform(0, 6.3)))
         xk.dup(cap, loc=tuple(b))
         # S-hook: loop through cap, straight shank, hook over the twig
-        xk.tube(f"Hook{n}", [(b[0], b[1], bz + 0.0638), (b[0] + 0.002, b[1], bz + 0.067), (b[0], b[1], bz + 0.072),
+        xk.tube(f"Hook{n}", [(b[0], b[1], bz + 0.0555), (b[0] + 0.002, b[1], bz + 0.0585), (b[0], b[1], bz + 0.063),
                              (top[0], top[1], top[2] - 0.004), (top[0] + 0.003, top[1], top[2] + 0.0035),
                              (top[0] + 0.006, top[1], top[2] - 0.001)], 0.0005, hook, res=4, bevel_res=1)
     for o in list(srcs.values()) + [cap]:

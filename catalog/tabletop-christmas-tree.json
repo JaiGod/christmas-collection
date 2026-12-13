@@ -6,12 +6,12 @@
  "description": "Decorated 3 ft tabletop fir in a burlap-sack pot tied with jute: whorled branch tiers with side branchlets and two-ranked needles, 60 mm glass baubles on wire hooks and a gold star.",
  "reference": "3 ft 'tree in burlap base' tabletop firs (National Tree Co./Puleo class, ~36 in x 20 in) and real Fraser/Nordmann fir branch structure",
  "dims_m": [
-  0.5832,
-  0.6305,
+  0.5829,
+  0.6316,
   0.9341
  ],
- "tris": 204575,
- "objects": 70,
+ "tris": 151290,
+ "objects": 58,
  "glb": "models/tabletop-christmas-tree.glb",
  "thumb": "thumbs/tabletop-christmas-tree.jpg",
  "blend": "blend/tabletop-christmas-tree.blend"

@@ -1,0 +1,18 @@
+{
+ "slug": "felt-gnome-ornament",
+ "name": "Felt Gnome Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "~130 mm tall incl. hat (plus 40 mm loop), 46 mm wide",
+ "description": "Swedish tomte ornament: grey felt body, long floppy red felt hat with back seam, round pink nose, white wool-roving beard made of individual locks, felt boots and a twine hanging loop.",
+ "reference": "Handmade Scandinavian felt tomte/nisse tree ornaments (typically 10-15 cm, wool felt + wool roving beard)",
+ "dims_m": [
+  0.0472,
+  0.0546,
+  0.1549
+ ],
+ "tris": 55472,
+ "objects": 10,
+ "glb": "models/felt-gnome-ornament.glb",
+ "thumb": "thumbs/felt-gnome-ornament.jpg",
+ "blend": "blend/felt-gnome-ornament.blend"
+}

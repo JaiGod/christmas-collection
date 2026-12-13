@@ -81,13 +81,14 @@ def body_surface(name, inset, z0, z1, m, nv=40):
     for sx in (1, -1):
         for half in (-1, 1):
             panel_grid(bm, gus(sx, half), 6, nv, z0, z1)
-    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-7) if False else None
+    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6)
     # orient faces outward
     for f in bm.faces:
         f.normal_update()
         c = f.calc_center_median()
         if f.normal.x * c.x / W + f.normal.y * c.y / D < 0: f.normal_flip()
     o = xk.from_bmesh(name, bm, m)
+    o.data.set_sharp_from_angle(angle=math.radians(8))   # hard folds at corners and gusset crease
     return o
 
 def build():
@@ -145,9 +146,9 @@ def build():
     tis = [xk.mat("Tissue paper white", (0.88, 0.88, 0.86), rough=0.8),
            xk.mat("Tissue paper red", (0.55, 0.03, 0.05), rough=0.8),
            xk.mat("Tissue paper gold", (0.75, 0.55, 0.20), rough=0.55, metal=0.3)]
-    tissue("TissueA", tis[0], rot=0.35, top=0.115, seed=1, depth=0.55)
-    tissue("TissueB", tis[1], rot=1.05, top=0.085, seed=2, depth=0.6, shrink=0.96)
-    tissue("TissueC", tis[0], rot=-0.45, top=0.095, seed=3, depth=0.62, shrink=0.93)
+    tissue("TissueA", tis[0], rot=0.35, top=0.11, seed=1, depth=0.55, cx=-0.042, cy=-0.008, size=0.10)
+    tissue("TissueB", tis[1], rot=1.05, top=0.09, seed=2, depth=0.6, cx=0.048, cy=0.01, size=0.095)
+    tissue("TissueC", tis[0], rot=-0.45, top=0.07, seed=3, depth=0.5, shrink=0.85, cx=0.012, cy=0.02, size=0.07)
 
 def catmull(pts, n):
     P = [Vector(p) for p in pts]; P = [P[0] * 2 - P[1]] + P + [P[-1] * 2 - P[-2]]
@@ -186,13 +187,13 @@ def rope(name, C, m1, m2, rc=0.0013, rs=0.0017, pitch=0.011):
             pts.append(S[i] + (Nn * math.cos(ph) + B * math.sin(ph)) * rc)
         xk.tube(f"{name}_ply{k}", pts, rs, m, res=1, bevel_res=2)
 
-def tissue(name, m, rot, top, seed, depth=0.55, shrink=1.0, n=46):
+def tissue(name, m, rot, top, seed, depth=0.55, shrink=1.0, n=46, cx=0.0, cy=0.0, size=0.13):
     """Square tissue sheet grabbed at its centre and stuffed into the bag: centre deep inside, pleated
     sides squeezed by the bag walls, corners rising above the rim. Crinkle noise on top."""
     rng = np.random.default_rng(seed)
-    waves = [(rng.uniform(15, 45), rng.uniform(15, 45), rng.uniform(0, 6.3), rng.uniform(0.6, 1.0)) for _ in range(6)]
-    fine = [(rng.uniform(80, 160), rng.uniform(80, 160), rng.uniform(0, 6.3)) for _ in range(4)]
-    npl = 7 + seed
+    waves = [(rng.uniform(5, 14), rng.uniform(5, 14), rng.uniform(0, 6.3), rng.uniform(0.6, 1.0)) for _ in range(5)]
+    fine = [(rng.uniform(30, 60), rng.uniform(30, 60), rng.uniform(0, 6.3)) for _ in range(3)]
+    npl = 4 + seed
     bm = bmesh.new(); grid = []
     for j in range(n + 1):
         row = []
@@ -203,18 +204,18 @@ def tissue(name, m, rot, top, seed, depth=0.55, shrink=1.0, n=46):
             corner = abs(math.cos(2 * (math.atan2(v, u)))) ** 2       # 1 at corners and edge mids
             zc = H * (1 - depth)
             z = zc + (H + top - zc) * (r ** 1.15) * (0.82 + 0.18 * corner)
-            rad = 0.13 * r * (1 + 0.30 * math.sin(npl * th + 3 * r))
-            x = rad * math.cos(th); y = rad * math.sin(th)
+            rad = size * r * (1 + 0.14 * math.sin(npl * th + 2 * r))
+            x = cx + rad * math.cos(th); y = cy + rad * math.sin(th)
             limx = (W / 2 - 0.004) * shrink + max(0.0, z - H) * 0.55
             limy = (D / 2 - 0.004) * shrink + max(0.0, z - H) * 0.55
             x = limx * math.tanh(x / limx); y = limy * math.tanh(y / limy)
-            amp = 0.006 * (0.4 + r)
+            amp = 0.008 * (0.3 + r)
             for (a, b, p, w) in waves:
                 x += amp * 0.5 * w * math.sin(a * u + b * v + p)
                 y += amp * 0.4 * w * math.sin(b * u - a * v + p * 1.7)
                 z += amp * 0.6 * w * math.sin(a * v - b * u + p * 0.6)
             for (a, b, p) in fine:
-                z += 0.0012 * math.sin(a * u + b * v + p); x += 0.0008 * math.sin(b * u + a * v + p)
+                z += 0.0007 * math.sin(a * u + b * v + p); x += 0.0005 * math.sin(b * u + a * v + p)
             if z < H - 0.002:   # keep inside the walls
                 x = max(-W / 2 + 0.003, min(W / 2 - 0.003, x)); y = max(-D / 2 + 0.003, min(D / 2 - 0.003, y))
             row.append(bm.verts.new((x, y, z)))

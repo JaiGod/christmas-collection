@@ -1,0 +1,18 @@
+{
+ "slug": "christmas-card-envelope",
+ "name": "Christmas Card & Envelope",
+ "category": "Paper Goods",
+ "real_size": "Card 127 x 178 mm per panel (5 x 7 in), envelope A7 133 x 184 mm",
+ "description": "Scored, folded 5x7 Christmas card in 0.4 mm card stock standing open (printed tree cover, 'Season's Greetings' inside with a handwritten note) beside its red A7 envelope lying with the pointed flap open, showing side/bottom flap seams, gum strip and a gold-and-green patterned liner.",
+ "reference": "US 5x7 folded greeting card (127 x 178 mm, 14 pt card stock) and A7 envelope 5.25 x 7.25 in with euro flap and liner",
+ "dims_m": [
+  0.3123,
+  0.2793,
+  0.178
+ ],
+ "tris": 332,
+ "objects": 8,
+ "glb": "models/christmas-card-envelope.glb",
+ "thumb": "thumbs/christmas-card-envelope.jpg",
+ "blend": "blend/christmas-card-envelope.blend"
+}

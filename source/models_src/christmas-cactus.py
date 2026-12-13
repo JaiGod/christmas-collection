@@ -46,11 +46,11 @@ def flower_texture():
 
 def add_segment(bm, uvl, M, L, W, T):
     """One phylloclade at frame M (local X = length, Y = width, Z = face normal)."""
-    NU, NV = 12, 8
+    NU, NV = 14, 6
     def hw(s):
         h = 0.32 + 0.68 * smooth(0.0, 0.42, s)
         # 2 rounded crenations per side + truncate shoulders at the tip
-        h *= 1 - 0.10 * (0.5 - 0.5 * math.cos(2 * math.pi * (s - 0.18) * 2.2)) * smooth(0.25, 0.4, s)
+        h *= 1 - 0.20 * (math.exp(-((s - 0.42) / 0.07) ** 2) + math.exp(-((s - 0.68) / 0.07) ** 2))   # crenate notches
         if s > 0.84: h *= math.sqrt(max(0.0, 1 - ((s - 0.84) / 0.19) ** 2)) * 0.6 + 0.4
         return W * h
     def P(s, w, side):
@@ -118,7 +118,7 @@ def build():
     count = [0]
     def grow(origin, d, up, depth):
         L = 0.034 * rnd.uniform(0.85, 1.12) * (0.85 if depth == 0 else 1.0)
-        W = 0.0105 * rnd.uniform(0.9, 1.1)
+        W = 0.0095 * rnd.uniform(0.9, 1.1)
         M, X, Y, Z = frame(origin, d, up)
         add_segment(bm, uvl, M, L, W, 0.0032)
         count[0] += 1
@@ -183,7 +183,7 @@ def build():
                     hw = hwm * (0.45 + 0.55 * math.sin(math.pi * min(1.0, s * 0.95)) ** 0.7) * (1 - s ** 8)
                     T = D.cross(R).normalized()
                     return B + D * ax + R * (rad - 0.25 * hw * w * w) + T * (w * hw)
-                NU, NV = 12, 4
+                NU, NV = 9, 4
                 vs = [[fl_bm.verts.new(tep(i / NU, -1 + 2 * j / NV)) for j in range(NV + 1)] for i in range(NU + 1)]
                 for i in range(NU):
                     for j in range(NV):
@@ -191,8 +191,8 @@ def build():
                         f = fl_bm.faces.new([vs[a][b] for a, b in order])
                         for lp, (a, b) in zip(f.loops, order): lp[fuv].uv = (b / NV, a / NU)
         # stamen column (white filaments in a bundle) + anthers, and the longer magenta style
-        for j in range(8):
-            a = 2 * math.pi * j / 8
+        for j in range(6):
+            a = 2 * math.pi * j / 6
             off = (Dy * math.cos(a) + Dz * math.sin(a)) * 0.0012
             end = B + D * (0.060 + 0.004 * (j % 3)) + off * 3 + Dz * 0.003
             xk.tube("Filament_%d_%d" % (nflow, j), [B + D * 0.01 + off, B + D * 0.04 + off * 1.5, end], 0.00035, stamen_m, res=4, bevel_res=1)

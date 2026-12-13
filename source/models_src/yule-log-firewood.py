@@ -42,7 +42,7 @@ def bark_tex(W=1024, H=512, seed=4):
     img = np.zeros((H, W), np.float32)
     for _ in range(420):
         cu = rng.integers(0, W); cv = rng.integers(0, H)
-        ln = rng.integers(10, 60); th = rng.integers(1, 4)
+        ln = rng.integers(8, 70); th = int(rng.choice([1, 2, 2, 3, 4, 5]))
         v0 = cv; v1 = min(H, cv + ln)
         img[v0:v1, max(0, cu - th // 2):cu + th // 2 + 1] = np.maximum(img[v0:v1, max(0, cu - th // 2):cu + th // 2 + 1], rng.uniform(0.5, 1))
     # black branch-scar "chevrons" and rough patches
@@ -61,8 +61,10 @@ def bark_tex(W=1024, H=512, seed=4):
     # inner orange bark where outer layer has peeled
     for _ in range(4):
         cu = rng.integers(0, W); cv = rng.integers(0, H)
-        d = (((U - cu) / 50.0) ** 2 + ((V - cv) / 22.0) ** 2)
-        m = (d < 1).astype(np.float32) * (rng.random((H, W)) > 0.15)
+        ang = np.arctan2(V - cv, U - cu)
+        edge = 1 + 0.35 * np.sin(ang * 3 + rng.uniform(0, 6)) + 0.2 * np.sin(ang * 7 + rng.uniform(0, 6))
+        d = (((U - cu) / 34.0) ** 2 + ((V - cv) / 16.0) ** 2) / edge ** 2
+        m = np.clip((1 - d) * 4, 0, 1) * (0.75 + 0.25 * rng.random((H, W)))
         col = col * (1 - m[..., None] * 0.85) + np.array([0.55, 0.30, 0.16]) * m[..., None] * 0.85
     col *= (0.97 + 0.06 * rng.random((H, W, 1)))
     rgba = np.ones((H, W, 4), np.float32); rgba[..., :3] = np.clip(col, 0, 1)
@@ -218,8 +220,8 @@ def fir_sprig(name, start, direction, length, m_stem, m_needle, rng, droop=0.0):
         pts.append(p)
     # smooth z along the run, lying on the log and drooping over its side
     stems = [(pts, 0.0015)]
-    for k in range(1, 5):
-        i = int(n * k / 5.5)
+    for k in range(1, 7):
+        i = int(n * k / 7.5)
         p = pts[i]; tang = (pts[i + 1] - pts[i]).normalized()
         sg = 1 if k % 2 else -1
         sd = (tang + Vector((-tang.y, tang.x, 0)).normalized() * sg * 0.9).normalized()
@@ -232,7 +234,7 @@ def fir_sprig(name, start, direction, length, m_stem, m_needle, rng, droop=0.0):
         for i in range(len(sp) - 1):
             tang = (sp[i + 1] - sp[i]).normalized()
             seg = (sp[i + 1] - sp[i]).length
-            m = max(1, int(seg / 0.0026))
+            m = max(1, int(seg / 0.0019))
             side = Vector((-tang.y, tang.x, 0))
             if side.length < 1e-6: side = Vector((1, 0, 0))
             side.normalize()
@@ -287,7 +289,7 @@ def build():
     log = build_log()
     xs = [-0.12, 0.0, 0.12]
     drill(log, xs)
-    m_wax = xk.mat("Taper wax red", (0.45, 0.02, 0.03), rough=0.35, sss=0.15)
+    m_wax = xk.mat("Taper wax red", (0.36, 0.008, 0.012), rough=0.35, sss=0.15)
     m_wick = xk.mat("Wick charred", (0.03, 0.025, 0.02), rough=0.9)
     m_flame = xk.mat("Flame", (1.0, 0.6, 0.2), rough=0.5, emit=(1.0, 0.55, 0.15), emit_strength=12.0)
     m_glow = xk.mat("Wick ember", (1.0, 0.3, 0.05), emit=(1.0, 0.3, 0.05), emit_strength=6.0)
@@ -303,6 +305,8 @@ def build():
     fir_sprig("FirB", (0.205, -0.03, 0), (-1, 0.15, 0), 0.17, m_stem, m_needle, nr)
     fir_sprig("FirC", (-0.04, -0.05, 0), (1, 0.55, 0), 0.10, m_stem, m_needle, nr)
     fir_sprig("FirD", (0.05, 0.045, 0), (-1, -0.6, 0), 0.09, m_stem, m_needle, nr)
+    fir_sprig("FirE", (-0.17, -0.03, 0), (1, 0.3, 0), 0.11, m_stem, m_needle, nr)
+    fir_sprig("FirF", (0.17, 0.035, 0), (-1, -0.35, 0), 0.10, m_stem, m_needle, nr)
     m_holly = xk.mat("Holly leaf", (0.02, 0.09, 0.03), rough=0.25, coat=0.6)
     m_berry = xk.mat("Holly berry", (0.55, 0.01, 0.015), rough=0.2, coat=0.8)
     m_calyx = xk.mat("Berry calyx", (0.04, 0.03, 0.02), rough=0.7)

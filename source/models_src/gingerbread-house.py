@@ -113,7 +113,7 @@ def bead_line(name, pts, r, m, spacing, squash=0.75):
 def gumdrop(name, loc, r, col, rot=0.0):
     prof = [(0, 0), (r, 0), (r * 1.0, r * 0.15), (r * 0.93, r * 0.6), (r * 0.78, r * 1.05),
             (r * 0.55, r * 1.33), (r * 0.28, r * 1.48), (0, r * 1.52)]
-    o = xk.lathe(name, prof, xk.mat("Gumdrop " + str(col), col, rough=0.72, sheen=0.6, sss=0.25), segments=28)
+    o = xk.lathe(name, prof, xk.mat("Gumdrop " + str(col), col, rough=0.6, sheen=0.1, sss=0.05), segments=28)
     o.location = loc; o.rotation_euler = (0, 0, rot)
     return o
 
@@ -198,7 +198,7 @@ def build():
     # ---------- cake board + spread snow
     BW, BD, BY = 290.0, 290.0, -28.0      # 11.5 in square drum, house set back to leave a front yard
     b = slab("Cake board", (-BW / 2, -BD / 2 + BY, 0), (BW, 0, 0), (0, BD, 0), (0, 0, BOARD_H), foil); xk.bevel(b, 1.5, 2)
-    icing_sheet("Board snow", (-BW / 2 + 4, -BD / 2 + 4 + BY, BOARD_H), (BW - 8, 0, 0), (0, BD - 8, 0), 90, 78,
+    icing_sheet("Board snow", (-BW / 2 + 4, -BD / 2 + 4 + BY, BOARD_H), (BW - 8, 0, 0), (0, BD - 8, 0), 72, 72,
                 2.0, 1.6, snow, thick=1.5)
 
     # ---------- walls (front gable faces -Y)
@@ -266,9 +266,9 @@ def build():
         # snow icing over the roof, lifted from the slab top
         top0 = org + nv * T
         icing_sheet("Roof snow", top0 + dv * 1.0 - Vector((0, -2, 0)) * 0 + Vector((0, -2, 0)), dv * (Ls + 1.0),
-                    (0, Ly + 4, 0), 34, 70, 2.6, 1.4, snow, thick=1.6) if s > 0 else \
+                    (0, Ly + 4, 0), 28, 58, 2.6, 1.4, snow, thick=1.6) if s > 0 else \
             icing_sheet("Roof snow", top0 + dv * (Ls + 1.0) + Vector((0, -2, 0)), -dv * (Ls + 1.0),
-                        (0, Ly + 4, 0), 34, 70, 2.6, 1.4, snow, thick=1.6)
+                        (0, Ly + 4, 0), 28, 58, 2.6, 1.4, snow, thick=1.6)
         # icicles hanging from the eave edge
         eave_edge = org + dv * Ls
         n = 26
@@ -278,6 +278,13 @@ def build():
             p = Vector((eave_edge.x + s * 0.9, y, eave_edge.z)) + nv * (T + 2.0)
             icicle("Icicle", tuple(p), Lc, RNG.uniform(1.8, 2.6), icing)
         roof_top_pts[s] = (org, dv, nv)
+        # row of mini starlight mints pressed into the snow just above the eave
+        for i in range(7):
+            y = -Ly / 2 + 20 + (Ly - 40) * i / 6
+            pc = org + dv * (Ls - 12) + nv * (T + 2.2) + Vector((0, y + Ly / 2, 0))
+            pm = peppermint_disc("Roof mint", tuple(pc), r=7.5, h=4.0, rot=RNG.uniform(0, 6))
+            pm.rotation_mode = 'ZYX'          # spin about own axis first, then tilt to the roof pitch
+            pm.rotation_euler = (0, s * a, RNG.uniform(0, 6))
 
     # ridge: piped bead + gumdrops
     rz = Z0 + PEAK + T / math.cos(a) * 0.9
@@ -338,7 +345,7 @@ def build():
         o, _ = cc.sweep("Door candy cane", cc.path_points(), cc.R, xk.image_mat("Cane stripes",
                         cc.stripe_texture(sum(math.dist(p, q) for p, q in zip(cc.path_points(), cc.path_points()[1:]))),
                         rough=0.18, coat=0.6))
-        sc = 0.48
+        sc = 480.0           # cane module works in metres; this file in mm -> 67 mm tall cane
         o.scale = (sc * -s, sc, sc)
         o.rotation_euler = (math.pi / 2, 0, 0)
         o.location = (s * 30, -D / 2 - 9, BOARD_H + 1.0)
@@ -349,6 +356,7 @@ def build():
         peppermint_disc("Peppermint", (x, y, BOARD_H + 1.6), rot=RNG.uniform(0, 6))
 
     # ---------- convert mm -> m, centre on X/Y
+    bpy.context.view_layer.update()
     S = Matrix.Scale(0.001, 4) @ Matrix.Translation((0, -BY, 0))
     for o in bpy.context.scene.objects:
         if o.parent is None:
