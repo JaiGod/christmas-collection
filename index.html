@@ -119,7 +119,7 @@ sizeSnow(); addEventListener('resize', sizeSnow);
   requestAnimationFrame(snow); })();
 
 /* ---------- catalog ---------- */
-const data = (await (await fetch('models.json')).json()).models;
+const data = (await (await fetch('models.json?t='+Date.now())).json()).models;
 const cats = ['All', ...new Set(data.map(m => m.category))];
 document.getElementById('sCount').textContent = data.length;
 document.getElementById('sCats').textContent = cats.length - 1;
