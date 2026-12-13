@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Collection — Blender 3D Models by Jaineil Rana</title>
+<meta name="description" content="A collection of Christmas 3D models built in Blender at real-world scale: ornaments, Erzgebirge wood art, wreaths, candles, sweets, toys and more. View each one in 3D and download it.">
+<style>
+:root{--night:#0b1420;--night2:#122031;--pine:#1f3d33;--gold:#e7b85a;--cream:#f5ecd9;--berry:#b3262f;--muted:#9fb0bf;--card:#132233;--line:#24384c}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--night);color:var(--cream);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+header,main,footer{position:relative;z-index:1}
+header{padding:64px 6vw 36px;background:radial-gradient(1200px 400px at 70% -10%,#24405a55,transparent),linear-gradient(#0b1420,#0b1420)}
+.eyebrow{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(34px,5.6vw,68px);line-height:1.05;margin:0;max-width:16ch}
+.lede{max-width:62ch;color:#d6dde4;margin:18px 0 0;font-size:17px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px;color:var(--muted);font-size:14px}
+.stats b{display:block;color:var(--cream);font-size:26px;font-family:Georgia,serif;font-weight:normal}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 6vw;background:#0b1420ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.chip{border:1px solid var(--line);background:transparent;color:var(--cream);padding:7px 13px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:#1b1407;border-color:var(--gold)}
+.chip:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.search{margin-left:auto;background:var(--night2);border:1px solid var(--line);color:var(--cream);padding:8px 12px;border-radius:8px;font:inherit;min-width:200px}
+#music{border:1px solid var(--gold);background:#2a1d08;color:var(--gold);padding:7px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+main{padding:28px 6vw 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:#4a6680}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#0f1b28}
+.card .meta{padding:12px 14px 14px}
+.card h3{margin:0;font-size:16px;font-weight:600}
+.card p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:40px 0}
+dialog{width:min(1100px,94vw);height:min(760px,90vh);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--night2);color:var(--cream)}
+dialog::backdrop{background:#000a}
+.viewer{display:grid;grid-template-columns:1fr 340px;height:100%}
+#stage{position:relative;background:radial-gradient(circle at 50% 40%,#1d3146,#0b1420)}
+#stage canvas{display:block;width:100%;height:100%}
+#loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted)}
+.side{padding:24px;overflow:auto;border-left:1px solid var(--line)}
+.side h2{font-family:Georgia,serif;font-weight:normal;font-size:28px;margin:0 0 4px}
+.side .cat{color:var(--gold);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.side dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;margin:18px 0}
+.side dt{color:var(--muted)}
+.side dd{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{display:inline-block;border:1px solid var(--line);color:var(--cream);text-decoration:none;padding:8px 12px;border-radius:8px;font-size:14px;background:transparent;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--berry);border-color:var(--berry)}
+.close{position:absolute;top:10px;right:12px;z-index:3;background:#0b1420cc;border:1px solid var(--line);color:var(--cream);border-radius:999px;width:36px;height:36px;font-size:18px;cursor:pointer}
+.hint{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--muted)}
+footer{padding:30px 6vw 50px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer a{color:var(--gold)}
+@media (max-width:760px){.viewer{grid-template-columns:1fr;grid-template-rows:55% 45%}.side{border-left:0;border-top:1px solid var(--line)}.search{margin-left:0;min-width:0;flex:1}}
+@media (prefers-reduced-motion:reduce){#snow{display:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header>
+  <p class="eyebrow">JaKing Studios · Blender</p>
+  <h1>The Christmas Collection</h1>
+  <p class="lede">Christmas objects modeled in Blender from real-world references: glass ornaments, Erzgebirge wood art, wreaths, candles, sweets, plants and toys. Everything is built at true scale. Open any model to turn it in 3D or download it.</p>
+  <div class="stats"><div><b id="sCount">—</b>models</div><div><b id="sCats">—</b>categories</div><div><b id="sTris">—</b>triangles total</div></div>
+</header>
+<div class="toolbar" role="toolbar" aria-label="Filter models">
+  <div id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  <input class="search" id="q" type="search" placeholder="Search models…" aria-label="Search models">
+  <button id="music" aria-pressed="false">♪ Play carols</button>
+</div>
+<main>
+  <div class="grid" id="grid" aria-live="polite"></div>
+</main>
+<dialog id="dlg" aria-labelledby="dName">
+  <button class="close" id="dClose" aria-label="Close viewer">×</button>
+  <div class="viewer">
+    <div id="stage"><div id="loading">Loading model…</div><span class="hint">Drag to rotate · scroll or pinch to zoom</span></div>
+    <div class="side">
+      <div class="cat" id="dCat"></div>
+      <h2 id="dName"></h2>
+      <p id="dDesc"></p>
+      <dl>
+        <dt>Real size</dt><dd id="dSize"></dd>
+        <dt>Model size</dt><dd id="dDims"></dd>
+        <dt>Based on</dt><dd id="dRef"></dd>
+        <dt>Triangles</dt><dd id="dTris"></dd>
+      </dl>
+      <div class="btns">
+        <button class="btn" id="dSpin">Pause spin</button>
+        <a class="btn primary" id="dGlb" download>Download .glb</a>
+        <a class="btn" id="dBlend" download>Download .blend</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<footer>
+  <p>Models, scripts and site by Jaineil Rana (JaKing). Built procedurally in Blender 5.3 at real-world scale; source on <a href="https://github.com/JaiGod/christmas-collection">GitHub</a>.</p>
+  <p>Music: “O Tannenbaum”, “Hark! The Herald Angels Sing” and “Il est né, le divin Enfant” performed by the chorus of the U.S. Army Band “Pershing's Own”. Public domain as works of the U.S. government, via <a href="https://commons.wikimedia.org/wiki/Category:Christmas_carols_performed_by_the_United_States_Army_Band">Wikimedia Commons</a>.</p>
+</footer>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+/* ---------- snow ---------- */
+const sc = document.getElementById('snow'), sx = sc.getContext('2d');
+let flakes = [];
+function sizeSnow(){ sc.width = innerWidth; sc.height = innerHeight;
+  flakes = Array.from({length: Math.round(innerWidth/9)}, () => ({x:Math.random()*sc.width, y:Math.random()*sc.height, r:.6+Math.random()*1.8, v:.25+Math.random()*.7, w:Math.random()*6.28})); }
+sizeSnow(); addEventListener('resize', sizeSnow);
+(function snow(){ sx.clearRect(0,0,sc.width,sc.height); sx.fillStyle='#ffffffb0';
+  for (const f of flakes){ f.y += f.v; f.w += .01; f.x += Math.sin(f.w)*.3; if (f.y > sc.height){ f.y = -4; f.x = Math.random()*sc.width; }
+    sx.beginPath(); sx.arc(f.x,f.y,f.r,0,6.283); sx.fill(); }
+  requestAnimationFrame(snow); })();
+
+/* ---------- catalog ---------- */
+const data = (await (await fetch('models.json')).json()).models;
+const cats = ['All', ...new Set(data.map(m => m.category))];
+document.getElementById('sCount').textContent = data.length;
+document.getElementById('sCats').textContent = cats.length - 1;
+document.getElementById('sTris').textContent = (data.reduce((a,m)=>a+m.tris,0)/1e6).toFixed(1)+'M';
+let cat = 'All', q = '';
+const chips = document.getElementById('chips');
+for (const c of cats){ const b = document.createElement('button'); b.className='chip'; b.textContent=c; b.setAttribute('aria-pressed', c==='All');
+  b.onclick = () => { cat = c; chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x===b)); render(); }; chips.append(b); }
+document.getElementById('q').oninput = e => { q = e.target.value.toLowerCase(); render(); };
+const grid = document.getElementById('grid');
+function render(){
+  const list = data.filter(m => (cat==='All'||m.category===cat) && (!q || (m.name+' '+m.category+' '+m.description).toLowerCase().includes(q)));
+  grid.innerHTML = '';
+  if (!list.length){ grid.innerHTML = '<p class="empty">No models match.</p>'; return; }
+  for (const m of list){
+    const b = document.createElement('button'); b.className='card';
+    b.innerHTML = `<img loading="lazy" alt="" src="${m.thumb}"><div class="meta"><h3></h3><p></p></div>`;
+    b.querySelector('h3').textContent = m.name; b.querySelector('p').textContent = m.category+' · '+m.real_size;
+    b.onclick = () => openModel(m); grid.append(b);
+  }
+}
+render();
+
+/* ---------- viewer ---------- */
+const dlg = document.getElementById('dlg'), stage = document.getElementById('stage'), loading = document.getElementById('loading');
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), .04).texture;
+const key = new THREE.DirectionalLight(0xfff0dc, 1.6); key.position.set(2,3,2); scene.add(key);
+const camera = new THREE.PerspectiveCamera(35, 1, .001, 100);
+const controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.2;
+const loader = new GLTFLoader(); let current = null, running = false;
+function resize(){ const r = stage.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); camera.aspect = r.width/Math.max(r.height,1); camera.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(stage);
+function loop(){ if (!running) return; controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); }
+const $ = id => document.getElementById(id);
+function openModel(m){
+  $('dName').textContent = m.name; $('dCat').textContent = m.category; $('dDesc').textContent = m.description;
+  $('dSize').textContent = m.real_size; $('dRef').textContent = m.reference; $('dTris').textContent = m.tris.toLocaleString();
+  $('dDims').textContent = m.dims_m.map(v => (v*100).toFixed(1)).join(' × ') + ' cm';
+  $('dGlb').href = m.glb; $('dBlend').href = m.blend;
+  if (current){ scene.remove(current); current = null; }
+  loading.style.display = 'grid'; loading.textContent = 'Loading model…';
+  dlg.showModal(); resize(); running = true; loop();
+  loader.load(m.glb, g => {
+    current = g.scene; const box = new THREE.Box3().setFromObject(current), size = box.getSize(new THREE.Vector3()), ctr = box.getCenter(new THREE.Vector3());
+    current.position.sub(ctr); scene.add(current);
+    const rad = size.length()/2; camera.near = rad/100; camera.far = rad*100; camera.updateProjectionMatrix();
+    camera.position.set(rad*1.6, rad*1.0, rad*2.4); controls.target.set(0,0,0); controls.minDistance = rad*.6; controls.maxDistance = rad*8; controls.update();
+    loading.style.display = 'none';
+  }, undefined, () => { loading.textContent = 'This model could not be loaded.'; });
+}
+$('dClose').onclick = () => dlg.close();
+dlg.addEventListener('close', () => { running = false; });
+$('dSpin').onclick = e => { controls.autoRotate = !controls.autoRotate; e.target.textContent = controls.autoRotate ? 'Pause spin' : 'Resume spin'; };
+
+/* ---------- music ---------- */
+const tracks = [['audio/o-tannenbaum.mp3','O Tannenbaum'],['audio/hark-the-herald.mp3','Hark! The Herald Angels Sing'],['audio/il-est-ne.mp3','Il est né, le divin Enfant']];
+const audio = new Audio(); audio.volume = .55; let ti = 0;
+const mb = $('music');
+audio.onended = () => { ti = (ti+1)%tracks.length; audio.src = tracks[ti][0]; audio.play(); mb.textContent = '♪ '+tracks[ti][1]+' — pause'; };
+mb.onclick = () => {
+  if (audio.paused){ if (!audio.src) audio.src = tracks[ti][0]; audio.play(); mb.setAttribute('aria-pressed','true'); mb.textContent = '♪ '+tracks[ti][1]+' — pause'; }
+  else { audio.pause(); mb.setAttribute('aria-pressed','false'); mb.textContent = '♪ Play carols'; }
+};
+</script>
+</body>
+</html>

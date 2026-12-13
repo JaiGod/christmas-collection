@@ -1,0 +1,18 @@
+{
+ "slug": "brass-candlestick-tapers",
+ "name": "Brass Candlesticks with Red Tapers",
+ "category": "Candles & Lights",
+ "real_size": "Candlesticks 100 mm base x 204 mm tall; tapers 7/8 in (22 mm) x 10 in (254 mm); pair 230 mm wide, 455 mm tall",
+ "description": "Two solid-brass candlesticks turned with a stepped ogee foot, knops, baluster stem, drip pan (bobeche) and socket cup, holding red taper candles burned to different lengths with drips running down to the pan, charred wicks and flames.",
+ "reference": "Traditional English/colonial turned brass baluster candlesticks (~8 in tall, 4 in foot, standard 7/8 in socket) with standard 10 in dinner tapers",
+ "dims_m": [
+  0.23,
+  0.101,
+  0.4754
+ ],
+ "tris": 34768,
+ "objects": 26,
+ "glb": "models/brass-candlestick-tapers.glb",
+ "thumb": "thumbs/brass-candlestick-tapers.jpg",
+ "blend": "blend/brass-candlestick-tapers.blend"
+}

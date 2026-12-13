@@ -1,0 +1,18 @@
+{
+ "slug": "gingerbread-man",
+ "name": "Gingerbread Man Cookie",
+ "category": "Christmas Baking",
+ "real_size": "127 mm tall x 110 mm wide x 6.5 mm thick (cookie), ~9 mm with buttons",
+ "description": "Baked gingerbread man with rounded puffed edges, darker baked rim, royal-icing outline, zig-zag cuffs, dot eyes, piped smile and three candy buttons.",
+ "reference": "5 in gingerbread-man cookie cutter, 1/4 in rolled dough; royal icing piped with a #2 round tip",
+ "dims_m": [
+  0.108,
+  0.1245,
+  0.0115
+ ],
+ "tris": 59282,
+ "objects": 15,
+ "glb": "models/gingerbread-man.glb",
+ "thumb": "thumbs/gingerbread-man.jpg",
+ "blend": "blend/gingerbread-man.blend"
+}

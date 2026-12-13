@@ -1,0 +1,18 @@
+{
+ "slug": "toy-drum",
+ "name": "Toy Snare Drum",
+ "category": "Toys",
+ "real_size": "203 mm (8 in) diameter x 150 mm tall; sticks 305 mm",
+ "description": "Red-shelled rope-tension toy drum with navy counter-hoops, white heads, brass zig-zag cord, leather tugs and a pair of maple drumsticks.",
+ "reference": "Classic 8-inch children's toy marching/snare drum (e.g. Cantabile 8in children's drum, Hey Play toy snare) and rope-tension field drum construction",
+ "dims_m": [
+  0.3077,
+  0.2302,
+  0.1617
+ ],
+ "tris": 23576,
+ "objects": 58,
+ "glb": "models/toy-drum.glb",
+ "thumb": "thumbs/toy-drum.jpg",
+ "blend": "blend/toy-drum.blend"
+}

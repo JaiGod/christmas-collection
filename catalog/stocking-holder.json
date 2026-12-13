@@ -1,0 +1,18 @@
+{
+ "slug": "stocking-holder",
+ "name": "Cast Iron Reindeer Stocking Holder",
+ "category": "Stockings & Mantel",
+ "real_size": "approx. 18 cm tall x 13.5 cm wide x 11.5 cm deep (incl. hook), ~1.3 kg",
+ "description": "Weighted cast-iron mantel stocking holder: stepped plinth on felt pads, standing reindeer silhouette with branching antlers, and a J hook projecting forward past the mantel edge.",
+ "reference": "Typical cast-iron reindeer/stag mantel stocking holders (Dibor, Birch Lane, Kohl's 2-pack): 15-18 cm tall, 1-1.5 kg, flat 1-1.5 cm thick figure on a heavy base with front hook",
+ "dims_m": [
+  0.135,
+  0.1191,
+  0.1817
+ ],
+ "tris": 5280,
+ "objects": 16,
+ "glb": "models/stocking-holder.glb",
+ "thumb": "thumbs/stocking-holder.jpg",
+ "blend": "blend/stocking-holder.blend"
+}

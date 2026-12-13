@@ -1,0 +1,18 @@
+{
+ "slug": "glass-pickle-ornament",
+ "name": "Glass Christmas Pickle Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "98 mm glass length (~110 mm with cap), 25 mm diameter",
+ "description": "Mouth-blown, silvered glass gherkin lacquered glossy green: gently curved body, raised warts with lighter tips, faint lengthwise ridges, rounded blossom end, crimped cap and loop.",
+ "reference": "Lauscha / Kaethe Wohlfahrt glossy glass Christmas pickle (9-10 cm)",
+ "dims_m": [
+  0.0281,
+  0.0264,
+  0.1087
+ ],
+ "tris": 46576,
+ "objects": 4,
+ "glb": "models/glass-pickle-ornament.glb",
+ "thumb": "thumbs/glass-pickle-ornament.jpg",
+ "blend": "blend/glass-pickle-ornament.blend"
+}

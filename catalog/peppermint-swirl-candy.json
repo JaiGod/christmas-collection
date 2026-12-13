@@ -1,0 +1,18 @@
+{
+ "slug": "peppermint-swirl-candy",
+ "name": "Peppermint Swirl Candy",
+ "category": "Candy & Sweets",
+ "real_size": "21 mm candy, 8 mm thick; wrapper ~70 mm end to end",
+ "description": "Round starlight peppermint with red pinwheel swirl in a clear cellophane wrapper with twisted, crinkled ends.",
+ "reference": "Generic individually wrapped starlight peppermint hard candy (approx. 5 g, 0.8 in diameter)",
+ "dims_m": [
+  0.0701,
+  0.0282,
+  0.0115
+ ],
+ "tris": 17100,
+ "objects": 3,
+ "glb": "models/peppermint-swirl-candy.glb",
+ "thumb": "thumbs/peppermint-swirl-candy.jpg",
+ "blend": "blend/peppermint-swirl-candy.blend"
+}

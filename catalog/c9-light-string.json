@@ -1,0 +1,18 @@
+{
+ "slug": "c9-light-string",
+ "name": "C9 Christmas Light String",
+ "category": "Candles & Lights",
+ "real_size": "Bulbs C9 = 1-1/8 in (29 mm) dia x ~3-1/4 in (80 mm) long on E17 base; sockets 12 in (305 mm) apart; ~1.9 m of wire",
+ "description": "Six faceted 'strawberry' C9 bulbs in red, green, blue, orange, yellow and red, glowing, each screwed into a green E17 socket clipped onto twisted green two-conductor wire, laid out in a gentle wave with a polarised male plug and a female end connector.",
+ "reference": "Classic C9 Christmas stringer: C9 faceted (strawberry) replacement bulbs, intermediate E17 sockets on 12-inch centres, green twisted-pair wire, NEMA 1-15 style end plugs",
+ "dims_m": [
+  1.6801,
+  0.3608,
+  0.0296
+ ],
+ "tris": 28996,
+ "objects": 62,
+ "glb": "models/c9-light-string.glb",
+ "thumb": "thumbs/c9-light-string.jpg",
+ "blend": "blend/c9-light-string.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "mulled-wine-mug",
+ "name": "Mug of Mulled Wine",
+ "category": "Food & Drink",
+ "real_size": "80 mm dia x 95 mm glass mug (~300 ml), 115 mm wide with handle",
+ "description": "Heat-resistant glass mug of mulled wine (Gluehwein) with a floating orange wheel, star anise and a cinnamon quill.",
+ "reference": "Typical 10 oz borosilicate / Irish-style glass mug (~80 mm dia, ~95 mm tall, 2.5 mm walls, solid glass D handle); navel orange ~65 mm dia, 5 mm slice; star anise ~30 mm across with 8 boat-shaped carpels; Ceylon cinnamon quill",
+ "dims_m": [
+  0.1156,
+  0.0828,
+  0.1223
+ ],
+ "tris": 15252,
+ "objects": 7,
+ "glb": "models/mulled-wine-mug.glb",
+ "thumb": "thumbs/mulled-wine-mug.jpg",
+ "blend": "blend/mulled-wine-mug.blend"
+}

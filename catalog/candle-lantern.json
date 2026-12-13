@@ -1,0 +1,18 @@
+{
+ "slug": "candle-lantern",
+ "name": "Candle Lantern",
+ "category": "Christmas Decor",
+ "real_size": "14 x 14 cm footprint, 36 cm tall incl. ring; 3 x 4 in pillar candle",
+ "description": "Black powder-coated steel lantern: four glass panes, hinged front door with hook latch, pyramid roof with collar and eyelet finial, ring handle, stepped base on bun feet, lit cream wax pillar candle.",
+ "reference": "Typical 14\" square black metal pillar-candle lantern (e.g. retail tabletop lanterns) with 3x4\" pillar candle",
+ "dims_m": [
+  0.152,
+  0.1535,
+  0.3544
+ ],
+ "tris": 11604,
+ "objects": 47,
+ "glb": "models/candle-lantern.glb",
+ "thumb": "thumbs/candle-lantern.jpg",
+ "blend": "blend/candle-lantern.blend"
+}

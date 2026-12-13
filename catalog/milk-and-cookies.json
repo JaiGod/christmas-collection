@@ -1,0 +1,18 @@
+{
+ "slug": "milk-and-cookies",
+ "name": "Milk and Cookies for Santa",
+ "category": "Food & Drink",
+ "real_size": "203 mm (8 in) plate, 75 mm cookies, 73 mm x 120 mm glass of milk",
+ "description": "A plate of chocolate-chip cookies and a glass of milk left out for Santa on Christmas Eve.",
+ "reference": "8 in porcelain dessert/salad plate (~20 cm, ~2 cm tall, foot ring); drop chocolate-chip cookies ~7-8 cm dia, ~1.2 cm thick with cracked domed tops and semi-sweet chips; 12 oz tumbler ~120 mm tall, ~73 mm rim, 2.5 mm wall, heavy base",
+ "dims_m": [
+  0.26,
+  0.226,
+  0.12
+ ],
+ "tris": 33016,
+ "objects": 14,
+ "glb": "models/milk-and-cookies.glb",
+ "thumb": "thumbs/milk-and-cookies.jpg",
+ "blend": "blend/milk-and-cookies.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "teddy-bear",
+ "name": "Classic Jointed Teddy Bear",
+ "category": "Toys",
+ "real_size": "30 cm standing size (about 24 cm tall seated)",
+ "description": "Golden mohair-look jointed teddy with humped back, felt paw and foot pads, black button eyes, satin-stitched nose and a red satin neck bow.",
+ "reference": "Classic early-1900s jointed mohair teddy bear proportions (Steiff Classic 1905 / 1920 30 cm replicas)",
+ "dims_m": [
+  0.1815,
+  0.1863,
+  0.2607
+ ],
+ "tris": 31964,
+ "objects": 56,
+ "glb": "models/teddy-bear.glb",
+ "thumb": "thumbs/teddy-bear.jpg",
+ "blend": "blend/teddy-bear.blend"
+}

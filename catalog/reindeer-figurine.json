@@ -1,0 +1,18 @@
+{
+ "slug": "reindeer-figurine",
+ "name": "Reindeer Figurine",
+ "category": "Figurines",
+ "real_size": "approx. 26 cm tall x 20 cm long (10 in), on 18 x 9 cm base",
+ "description": "Hand-painted resin reindeer standing on an oval walnut plinth: caribou proportions, cream neck mane and rump patch, cloven hooves, branching antlers with brow tines.",
+ "reference": "Tabletop resin/wood reindeer figurines (~10 in) modelled on caribou (Rangifer tarandus) anatomy",
+ "dims_m": [
+  0.244,
+  0.1129,
+  0.2862
+ ],
+ "tris": 73164,
+ "objects": 30,
+ "glb": "models/reindeer-figurine.glb",
+ "thumb": "thumbs/reindeer-figurine.jpg",
+ "blend": "blend/reindeer-figurine.blend"
+}

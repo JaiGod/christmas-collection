@@ -1,0 +1,18 @@
+{
+ "slug": "pillar-candle-trio",
+ "name": "Pillar Candle Trio",
+ "category": "Candles & Lights",
+ "real_size": "Candles 76 mm dia x 102/152/203 mm (3x4, 3x6, 3x8 in); tray 340 mm dia",
+ "description": "Three ivory unscented pillar candles of stepped heights, each burned in with a melt pool, raised wax rim, side drips, curled wick and flame, grouped on a turned walnut tray with Fraser-fir sprigs and red hypericum berries.",
+ "reference": "Standard 3-inch-diameter paraffin pillar candles (3x4, 3x6, 3x8 in) as sold for centrepieces; round wooden serving tray; Fraser fir clippings",
+ "dims_m": [
+  0.34,
+  0.34,
+  0.2414
+ ],
+ "tris": 76556,
+ "objects": 148,
+ "glb": "models/pillar-candle-trio.glb",
+ "thumb": "thumbs/pillar-candle-trio.jpg",
+ "blend": "blend/pillar-candle-trio.blend"
+}

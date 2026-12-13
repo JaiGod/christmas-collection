@@ -1,0 +1,18 @@
+{
+ "slug": "yule-log-firewood",
+ "name": "Birch Yule Log Centerpiece",
+ "category": "Candles & Lights",
+ "real_size": "Log 410 mm long x 105 mm dia (split flat, 75 mm tall); 3 holes 23 mm dia x 25 mm deep; tapers 22 mm x 200 mm",
+ "description": "White-birch log split flat on the underside, three drilled holes holding red taper candles with flames, dressed with Fraser-fir sprigs, holly leaves, red berries and a cone.",
+ "reference": "Handmade birch-log taper/tealight centrepieces (~16 x 4 in, 7/8 in drilled holes); paper-birch bark appearance; standard 7/8 in dinner tapers",
+ "dims_m": [
+  0.4256,
+  0.1374,
+  0.3031
+ ],
+ "tris": 41364,
+ "objects": 70,
+ "glb": "models/yule-log-firewood.glb",
+ "thumb": "thumbs/yule-log-firewood.jpg",
+ "blend": "blend/yule-log-firewood.blend"
+}

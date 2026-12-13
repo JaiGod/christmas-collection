@@ -1,0 +1,18 @@
+{
+ "slug": "christmas-pyramid",
+ "name": "Erzgebirge Christmas Pyramid",
+ "category": "Decorations",
+ "real_size": "approx. 47 cm tall, 30 cm across the base, 38 cm propeller span",
+ "description": "Three-tier German wooden candle pyramid: hexagonal frame on turned spindles, six candles, brass shaft on a glass bearing, three rotating discs of turned figures and an 8-blade propeller.",
+ "reference": "Traditional Erzgebirge (Seiffen) 3-tier Weihnachtspyramide with 14 mm candles",
+ "dims_m": [
+  0.37,
+  0.37,
+  0.502
+ ],
+ "tris": 35192,
+ "objects": 170,
+ "glb": "models/christmas-pyramid.glb",
+ "thumb": "thumbs/christmas-pyramid.jpg",
+ "blend": "blend/christmas-pyramid.blend"
+}

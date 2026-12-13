@@ -1,0 +1,18 @@
+{
+ "slug": "advent-wreath",
+ "name": "Advent Wreath",
+ "category": "Wreaths & Garlands",
+ "real_size": "~40 cm diameter, ~29 cm tall (10 in x 7/8 in taper candles)",
+ "description": "Table Advent wreath: brass four-cup taper ring with three violet and one rose taper, fir greenery and small pine cones; three candles lit as on the third Sunday of Advent.",
+ "reference": "Traditional Advent wreath ring (metal taper-candle ring, ~12 in) with standard 10 in x 7/8 in liturgical Advent tapers, 3 purple + 1 rose",
+ "dims_m": [
+  0.5336,
+  0.5222,
+  0.3082
+ ],
+ "tris": 87878,
+ "objects": 32,
+ "glb": "models/advent-wreath.glb",
+ "thumb": "thumbs/advent-wreath.jpg",
+ "blend": "blend/advent-wreath.blend"
+}

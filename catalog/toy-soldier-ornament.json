@@ -1,0 +1,18 @@
+{
+ "slug": "toy-soldier-ornament",
+ "name": "Toy Soldier Drummer Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "12.5 cm figure (about 5 in), 15 cm with hanging loop",
+ "description": "Hand-painted turned-wood toy soldier drummer ornament with shako, drum and gold cord loop.",
+ "reference": "Common 5 in turned-wood nutcracker/toy-soldier tree ornaments (red tunic, black shako, drum, screw-eye cord hanger)",
+ "dims_m": [
+  0.0364,
+  0.048,
+  0.1552
+ ],
+ "tris": 15836,
+ "objects": 51,
+ "glb": "models/toy-soldier-ornament.glb",
+ "thumb": "thumbs/toy-soldier-ornament.jpg",
+ "blend": "blend/toy-soldier-ornament.blend"
+}

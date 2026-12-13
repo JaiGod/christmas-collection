@@ -1,0 +1,18 @@
+{
+ "slug": "glass-ball-ornament",
+ "name": "Glass Ball Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "80 mm diameter",
+ "description": "Blown-glass bauble with a crimped, fluted brass cap and spring-wire hanger.",
+ "reference": "Classic Shiny-Brite / Lauscha-style glass ball ornament",
+ "dims_m": [
+  0.08,
+  0.08,
+  0.0972
+ ],
+ "tris": 7842,
+ "objects": 3,
+ "glb": "models/glass-ball-ornament.glb",
+ "thumb": "thumbs/glass-ball-ornament.jpg",
+ "blend": "blend/glass-ball-ornament.blend"
+}

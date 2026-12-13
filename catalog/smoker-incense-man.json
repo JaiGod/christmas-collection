@@ -1,0 +1,18 @@
+{
+ "slug": "smoker-incense-man",
+ "name": "Erzgebirge Incense Smoker (R\u00e4uchermann)",
+ "category": "Decorations",
+ "real_size": "approx. 19 cm tall, 8 cm plinth diameter",
+ "description": "Turned and hand-painted wooden pipe smoker: two-part body split at the waist (incense cone chamber inside), drilled mouth hole, long clay-style pipe, top hat, beard and brass buttons.",
+ "reference": "Traditional Erzgebirge (Seiffen) R\u00e4uchermann pipe smoker, two-part turned body, 18-20 cm",
+ "dims_m": [
+  0.082,
+  0.089,
+  0.1995
+ ],
+ "tris": 13636,
+ "objects": 44,
+ "glb": "models/smoker-incense-man.glb",
+ "thumb": "thumbs/smoker-incense-man.jpg",
+ "blend": "blend/smoker-incense-man.blend"
+}

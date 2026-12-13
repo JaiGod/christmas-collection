@@ -1,0 +1,18 @@
+{
+ "slug": "nutcracker-soldier",
+ "name": "Nutcracker Soldier",
+ "category": "Decorations",
+ "real_size": "38 cm tall, 13 cm base",
+ "description": "Painted lathe-turned wooden nutcracker soldier with working lever jaw, white fur beard, tall shako and sword.",
+ "reference": "Traditional Erzgebirge / Seiffen 38 cm soldier nutcracker (beech/linden, lacquer paint, rabbit-fur beard, rear lever jaw)",
+ "dims_m": [
+  0.1321,
+  0.1312,
+  0.389
+ ],
+ "tris": 25630,
+ "objects": 68,
+ "glb": "models/nutcracker-soldier.glb",
+ "thumb": "thumbs/nutcracker-soldier.jpg",
+ "blend": "blend/nutcracker-soldier.blend"
+}

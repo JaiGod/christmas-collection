@@ -1,0 +1,18 @@
+{
+ "slug": "straw-star-ornament",
+ "name": "Straw Star Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "100 mm point to point, ~3 mm thick",
+ "description": "Swedish 8-point woven straw star: flattened split straws in a long + and short x cross, bound with red cotton thread woven round the centre and whipped at each arm, with a red thread hanger.",
+ "reference": "Traditional Swedish halmstj\u00e4rna / Skansen-style straw star ornaments (typically 8-12 cm, red thread binding)",
+ "dims_m": [
+  0.1,
+  0.006,
+  0.1263
+ ],
+ "tris": 21680,
+ "objects": 25,
+ "glb": "models/straw-star-ornament.glb",
+ "thumb": "thumbs/straw-star-ornament.jpg",
+ "blend": "blend/straw-star-ornament.blend"
+}

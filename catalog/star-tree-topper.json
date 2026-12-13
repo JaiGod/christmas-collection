@@ -1,0 +1,18 @@
+{
+ "slug": "star-tree-topper",
+ "name": "Gold Star Tree Topper",
+ "category": "Tree Toppers",
+ "real_size": "star 23 cm across, 26 cm tall overall incl. 9 cm coil mount",
+ "description": "Faceted five-point star of two pressed brass-tone halves joined by a crimped seam, on a collar and tapered spiral spring that twists onto the tree's top shoot.",
+ "reference": "Typical 9-inch gold metal 3D star toppers with spiral coil base (Kurt Adler / Alpine style)",
+ "dims_m": [
+  0.2218,
+  0.0514,
+  0.2688
+ ],
+ "tris": 6296,
+ "objects": 4,
+ "glb": "models/star-tree-topper.glb",
+ "thumb": "thumbs/star-tree-topper.jpg",
+ "blend": "blend/star-tree-topper.blend"
+}

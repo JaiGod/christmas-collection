@@ -1,0 +1,18 @@
+{
+ "slug": "finial-drop-ornament",
+ "name": "Vintage Mercury Glass Finial Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "150 mm glass length (~165 mm with cap), 46 mm max diameter",
+ "description": "Blown, silvered (mercury) glass drop: small top bulb, 16-rib melon main bulb painted translucent red, beaded collars and a long eight-ridged spike, with crimped cap and wire loop.",
+ "reference": "Mid-century West-German / Shiny-Brite mercury-glass finial drop ornaments (14-16 cm)",
+ "dims_m": [
+  0.0454,
+  0.0454,
+  0.166
+ ],
+ "tris": 69004,
+ "objects": 4,
+ "glb": "models/finial-drop-ornament.glb",
+ "thumb": "thumbs/finial-drop-ornament.jpg",
+ "blend": "blend/finial-drop-ornament.blend"
+}

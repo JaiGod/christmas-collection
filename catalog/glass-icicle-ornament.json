@@ -1,0 +1,18 @@
+{
+ "slug": "glass-icicle-ornament",
+ "name": "Twisted Glass Icicle Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "140 mm glass length (~165 mm with cap and hook), 18 mm max width",
+ "description": "Hand-drawn clear glass icicle with a four-lobed star section twisted along its length, faintly iridescent, finished with a crimped silver cap, wire loop and ornament hook.",
+ "reference": "Lauscha / vintage West-German twisted clear glass icicle ornaments (13-15 cm)",
+ "dims_m": [
+  0.017,
+  0.0174,
+  0.1722
+ ],
+ "tris": 39774,
+ "objects": 6,
+ "glb": "models/glass-icicle-ornament.glb",
+ "thumb": "thumbs/glass-icicle-ornament.jpg",
+ "blend": "blend/glass-icicle-ornament.blend"
+}

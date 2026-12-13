@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-advent-calendar",
+ "name": "Wooden Advent Calendar House",
+ "category": "Decor",
+ "real_size": "36 cm wide x 43 cm tall x 13 cm deep",
+ "description": "House-shaped wooden Advent calendar with 24 numbered pull-out drawers, brass knobs, shingled pitched roof, chimney and gable star. Drawer 24 and 7 are pulled out to show the drawer boxes.",
+ "reference": "Fill-your-own wooden house Advent calendars (Woodpeckers 15 x 14.25 in, Anko 37.5 x 33 cm, HOMCOM 24-drawer house): 9 mm ply carcass, 4 x 6 drawer grid, ~7.5 x 4 cm drawer fronts",
+ "dims_m": [
+  0.4086,
+  0.1858,
+  0.448
+ ],
+ "tris": 17780,
+ "objects": 183,
+ "glb": "models/wooden-advent-calendar.glb",
+ "thumb": "thumbs/wooden-advent-calendar.jpg",
+ "blend": "blend/wooden-advent-calendar.blend"
+}

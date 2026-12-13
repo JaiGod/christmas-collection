@@ -1,0 +1,18 @@
+{
+ "slug": "wrapped-gift-box",
+ "name": "Wrapped Gift Box",
+ "category": "Gifts & Wrapping",
+ "real_size": "26 x 20 x 14 cm box, 25 mm (1 in) satin ribbon, bow ~16 cm across",
+ "description": "Box wrapped in red snowflake paper with folded and taped end flaps, a hemmed back seam, gold satin ribbon crossing on all faces and a hand-tied two-loop bow with V-cut tails.",
+ "reference": "Standard hand gift-wrap method (paper wrapped round the box, overlap seam on the back, ends folded as side ears + top/bottom trapezoid flaps and taped); 1-inch double-face satin ribbon",
+ "dims_m": [
+  0.2632,
+  0.2024,
+  0.1952
+ ],
+ "tris": 11116,
+ "objects": 22,
+ "glb": "models/wrapped-gift-box.glb",
+ "thumb": "thumbs/wrapped-gift-box.jpg",
+ "blend": "blend/wrapped-gift-box.blend"
+}

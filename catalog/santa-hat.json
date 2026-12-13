@@ -1,0 +1,18 @@
+{
+ "slug": "santa-hat",
+ "name": "Santa Hat",
+ "category": "Wearables",
+ "real_size": "58 cm head circumference, ~36 cm cone length, 7.5 cm cuff, 6.5 cm pom-pom",
+ "description": "Classic red velvet Santa hat with a rolled white plush cuff, drooping tip with cloth folds, hollow sewn cone with back seam and a fluffy pom-pom.",
+ "reference": "Adult one-size velvet Santa hat (~14 in long, 3 in cuff, 22-23 in head circumference)",
+ "dims_m": [
+  0.3274,
+  0.2165,
+  0.2455
+ ],
+ "tris": 121068,
+ "objects": 5,
+ "glb": "models/santa-hat.glb",
+ "thumb": "thumbs/santa-hat.jpg",
+ "blend": "blend/santa-hat.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "santa-sleigh-decor",
+ "name": "Santa Sleigh (Decor)",
+ "category": "Tabletop Decor",
+ "real_size": "approx. 38 cm long x 18 cm wide x 22 cm high (15 x 7 x 8.5 in)",
+ "description": "Painted red wooden sleigh with gold-leaf edge trim and painted scrolls, tufted green velvet seat, on gold-finish wrought-iron runners with spiral front curls.",
+ "reference": "Typical tabletop holiday decor sleighs, ~15 in W x 8 in H x 7 in D (painted wood / scrolled metal)",
+ "dims_m": [
+  0.3927,
+  0.1764,
+  0.2287
+ ],
+ "tris": 40228,
+ "objects": 45,
+ "glb": "models/santa-sleigh-decor.glb",
+ "thumb": "thumbs/santa-sleigh-decor.jpg",
+ "blend": "blend/santa-sleigh-decor.blend"
+}

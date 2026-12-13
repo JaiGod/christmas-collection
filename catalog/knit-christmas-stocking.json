@@ -1,0 +1,18 @@
+{
+ "slug": "knit-christmas-stocking",
+ "name": "Chunky Knit Christmas Stocking",
+ "category": "Stockings & Mantel",
+ "real_size": "approx. 53 cm tall (incl. cuff) x 37 cm heel-to-toe x 10 cm deep when filled; loop 7 cm",
+ "description": "Chunky stranded-knit stocking in red and cream with Nordic star and peerie bands, a ribbed fold-over cuff and twisted cord loop; modelled stuffed, with a fuller, slightly sagging lower leg and foot.",
+ "reference": "Classic chunky Nordic/Fair Isle knit stockings (e.g. L.L.Bean Chunky Knit, Dibor chunky knitted stocking): ~20 in long, 8 in wide leg, 5-6 in folded cuff, ~1 cm chunky stitches",
+ "dims_m": [
+  0.3864,
+  0.1111,
+  0.5789
+ ],
+ "tris": 61792,
+ "objects": 4,
+ "glb": "models/knit-christmas-stocking.glb",
+ "thumb": "thumbs/knit-christmas-stocking.jpg",
+ "blend": "blend/knit-christmas-stocking.blend"
+}

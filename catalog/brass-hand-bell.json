@@ -1,0 +1,18 @@
+{
+ "slug": "brass-hand-bell",
+ "name": "Brass Hand Bell",
+ "category": "Bells",
+ "real_size": "approx. 200 mm tall, 105 mm mouth diameter",
+ "description": "Cast brass hand bell with thick sound-bow lip, turned decorative rings, brass ferrule, turned walnut handle and an iron ball clapper hung from a staple inside the crown.",
+ "reference": "Traditional brass schoolmaster's hand bell with wooden handle (approx. 7-8 in x 4 in)",
+ "dims_m": [
+  0.1052,
+  0.1052,
+  0.2198
+ ],
+ "tris": 15136,
+ "objects": 8,
+ "glb": "models/brass-hand-bell.glb",
+ "thumb": "thumbs/brass-hand-bell.jpg",
+ "blend": "blend/brass-hand-bell.blend"
+}

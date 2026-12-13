@@ -1,0 +1,18 @@
+{
+ "slug": "eggnog-glass",
+ "name": "Glass of Eggnog",
+ "category": "Food & Drink",
+ "real_size": "80 mm dia x 88 mm glass; 105 mm cinnamon stick",
+ "description": "Heavy-based rocks glass of eggnog with a meniscus, a grated-nutmeg dusting and a Ceylon cinnamon quill.",
+ "reference": "Standard 8-9 oz old-fashioned / rocks glass (~80 mm rim, ~85-90 mm tall, thick sham base); Ceylon cinnamon quills ~10 mm dia, rolled multi-layer bark; freshly grated nutmeg specks",
+ "dims_m": [
+  0.091,
+  0.0799,
+  0.1133
+ ],
+ "tris": 14680,
+ "objects": 4,
+ "glb": "models/eggnog-glass.glb",
+ "thumb": "thumbs/eggnog-glass.jpg",
+ "blend": "blend/eggnog-glass.blend"
+}

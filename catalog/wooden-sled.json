@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-sled",
+ "name": "Wooden Sled",
+ "category": "Winter Fun",
+ "real_size": "1.22 m long x 0.46 m wide (steering bar) x 0.19 m high",
+ "description": "Classic steerable wooden slat sled: four varnished hardwood deck slats on cross battens, red-painted bent-steel knees and runners with polished wear strips, curled steering front, pivoting steering bar and a hemp pull rope.",
+ "reference": "Flexible Flyer 48-inch metal-runner steel & wood sled (deck ~0.36 m wide, steering bar ~0.46 m, runner track ~0.33 m)",
+ "dims_m": [
+  1.4605,
+  0.47,
+  0.2024
+ ],
+ "tris": 23996,
+ "objects": 60,
+ "glb": "models/wooden-sled.glb",
+ "thumb": "thumbs/wooden-sled.jpg",
+ "blend": "blend/wooden-sled.blend"
+}

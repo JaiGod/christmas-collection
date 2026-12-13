@@ -1,0 +1,18 @@
+{
+ "slug": "rocking-horse-ornament",
+ "name": "Rocking Horse Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "10.7 cm long x 6.5 cm tall (9.5 cm with cord loop)",
+ "description": "Painted carved-wood rocking horse ornament with bow rockers, stretchers, saddle, stirrups, yarn mane/tail and cord hanger.",
+ "reference": "Traditional 3-4 in wooden rocking-horse Christmas tree ornaments (Erzgebirge/Kaethe Wohlfahrt style)",
+ "dims_m": [
+  0.1069,
+  0.0299,
+  0.0948
+ ],
+ "tris": 38396,
+ "objects": 98,
+ "glb": "models/rocking-horse-ornament.glb",
+ "thumb": "thumbs/rocking-horse-ornament.jpg",
+ "blend": "blend/rocking-horse-ornament.blend"
+}

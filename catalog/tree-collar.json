@@ -1,0 +1,18 @@
+{
+ "slug": "tree-collar",
+ "name": "Woven Rattan Tree Collar",
+ "category": "Tree Decor",
+ "real_size": "61 cm top diameter, 68 cm base diameter, 26 cm tall",
+ "description": "Hand-woven natural rattan tree collar: 60 vertical round-reed stakes, flat cane weavers in alternating over-under rows, and spiral cane-wrapped rims; tapers outward to sit over a tree stand.",
+ "reference": "Common rattan/wicker Christmas tree collars (24 in top opening, ~27 in base, 10 in tall)",
+ "dims_m": [
+  0.6904,
+  0.6906,
+  0.2604
+ ],
+ "tris": 104640,
+ "objects": 86,
+ "glb": "models/tree-collar.glb",
+ "thumb": "thumbs/tree-collar.jpg",
+ "blend": "blend/tree-collar.blend"
+}

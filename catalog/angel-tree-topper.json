@@ -1,0 +1,18 @@
+{
+ "slug": "angel-tree-topper",
+ "name": "Angel Tree Topper",
+ "category": "Tree Toppers",
+ "real_size": "29 cm tall incl. halo, gown 13 cm across, 22 cm wingspan",
+ "description": "Ivory satin angel with hollow cone gown (fits over the tree's top shoot), gold braid trim, bell sleeves with praying hands, feathered gold-edged wings and a halo on a wire stalk.",
+ "reference": "Traditional 10-11 in. fabric angel tree toppers with cone skirt (hollow interior ~4 cm opening)",
+ "dims_m": [
+  0.2156,
+  0.1363,
+  0.2935
+ ],
+ "tris": 22558,
+ "objects": 33,
+ "glb": "models/angel-tree-topper.glb",
+ "thumb": "thumbs/angel-tree-topper.jpg",
+ "blend": "blend/angel-tree-topper.blend"
+}

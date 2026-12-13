@@ -1,0 +1,18 @@
+{
+ "slug": "holly-sprig",
+ "name": "Holly Sprig",
+ "category": "Greenery & Plants",
+ "real_size": "approx. 24 cm long sprig, leaves 7-8 cm, berries 8 mm",
+ "description": "Cut English holly sprig: alternate spiny leaves with undulating margins, glossy dark upper surface, pale midrib and margin, and axillary clusters of red berries with dark stigma dots.",
+ "reference": "Ilex aquifolium (English/Christmas holly) \u2014 botanical descriptions (leaf 5-12 cm, berries 6-10 mm, alternate phyllotaxis)",
+ "dims_m": [
+  0.2865,
+  0.1533,
+  0.0298
+ ],
+ "tris": 34608,
+ "objects": 6,
+ "glb": "models/holly-sprig.glb",
+ "thumb": "thumbs/holly-sprig.jpg",
+ "blend": "blend/holly-sprig.blend"
+}
