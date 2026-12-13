@@ -169,7 +169,7 @@ def build_skate(tag, side, mats):
         return hit + hn * lift, hn
 
     # ---- tongue (padded, rises ~3 cm above collar front)
-    th = list(np.linspace(0.050, H + 0.030, 26))
+    th = list(np.linspace(0.060, H + 0.030, 26))
     lats = np.linspace(-0.023, 0.023, 9)
     outer, inner = [], []
     for i, h in enumerate(th):
@@ -182,7 +182,7 @@ def build_skate(tag, side, mats):
     keep(slab_from_grid(f"Tongue{tag}", outer, inner, pad_m))
 
     # ---- lacing facings (quarters' edges) on both sides of the tongue
-    fh = list(np.linspace(0.056, H - 0.004, 22))
+    fh = list(np.linspace(0.058, H - 0.004, 22))
     for s in (1, -1):
         la = [s * v for v in np.linspace(0.016, 0.034, 5)]
         outer = [[surf(h, l, 0.0072 - 0.0025 * abs(abs(l) - 0.016) / 0.018)[0] for l in la] for h in fh]
@@ -317,7 +317,7 @@ def build():
     pad = xk.mat("Padded collar leather", (0.86, 0.84, 0.80), rough=0.5, sheen=0.3)
     sole_m = xk.mat("Sole leather", (0.20, 0.10, 0.045), rough=0.6, coat=0.2)
     heel_m = xk.mat("Heel leather dark", (0.13, 0.065, 0.03), rough=0.6, coat=0.2)
-    steel = xk.mat("Chrome blade steel", (0.86, 0.86, 0.88), rough=0.12, metal=1.0)
+    steel = xk.mat("Chrome blade steel", (0.86, 0.86, 0.88), rough=0.18, metal=1.0)
     lace = xk.mat("Cotton lace", (0.88, 0.87, 0.84), rough=0.9, sheen=0.6)
     eyelet = xk.mat("Nickel eyelets", (0.80, 0.80, 0.80), rough=0.25, metal=1.0)
     mats = (leather, inner_l, sole_m, heel_m, steel, lace, eyelet, pad)

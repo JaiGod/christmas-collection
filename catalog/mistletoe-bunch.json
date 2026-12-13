@@ -1,0 +1,18 @@
+{
+ "slug": "mistletoe-bunch",
+ "name": "Mistletoe Bunch",
+ "category": "Wreaths & Greenery",
+ "real_size": "approx. 30 cm tall incl. hanging loop, 25 cm wide; leaves 4-6 cm, berries 8 mm",
+ "description": "Hanging bunch of European mistletoe: forked yellow-green stems with swollen nodes, paired leathery leaves at the tips, translucent white berries in the forks, tied with a red satin ribbon, bow with dovetail tails and a hanging loop.",
+ "reference": "Viscum album (European mistletoe) botanical descriptions; typical florist Christmas mistletoe bunch tied with 25 mm satin ribbon",
+ "dims_m": [
+  0.3627,
+  0.3499,
+  0.34
+ ],
+ "tris": 113320,
+ "objects": 5,
+ "glb": "models/mistletoe-bunch.glb",
+ "thumb": "thumbs/mistletoe-bunch.jpg",
+ "blend": "blend/mistletoe-bunch.blend"
+}

@@ -34,7 +34,7 @@ def skin_material():
     H, W = 512, 1024
     n1 = fbm(H, W, (6, 14, 40), (1, .5, .25), seed=1)
     n2 = fbm(H, W, (24, 60, 160), (1, .6, .5), seed=2)
-    light = np.array([0.50, 0.17, 0.035]); mid = np.array([0.28, 0.075, 0.014]); dark = np.array([0.095, 0.024, 0.006])
+    light = np.array([0.60, 0.31, 0.07]); mid = np.array([0.36, 0.14, 0.028]); dark = np.array([0.13, 0.045, 0.01])
     t = np.clip((n1 - 0.30) / 0.45, 0, 1)[..., None]
     col = light * (1 - t) + mid * t
     d = np.clip((n2 - 0.55) / 0.25, 0, 1)[..., None] ** 1.2      # browned blisters

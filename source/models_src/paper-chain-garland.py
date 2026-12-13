@@ -70,7 +70,7 @@ def loop_mesh(bm, uvl, center, ex, ey, ez, seam, mat_idx, jitter):
 
 
 def build():
-    red = xk.image_mat("Construction paper red", paper_tex((0.42, 0.02, 0.025), 1), rough=0.88)
+    red = xk.image_mat("Construction paper red", paper_tex((0.50, 0.0, 0.012), 1), rough=0.88)
     green = xk.image_mat("Construction paper green", paper_tex((0.03, 0.24, 0.07), 2), rough=0.88)
     N = 22
     # catenary through the link centres: arc length L, span S

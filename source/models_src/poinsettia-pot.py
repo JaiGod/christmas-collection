@@ -157,9 +157,9 @@ def pot_and_foil():
                 rb = rbm + 0.003 + (rt + 0.006 - rbm - 0.003) * (z / H)
             else:
                 rb = rt + 0.006 + (z - H) * 0.55
-            amp = 0.05 + 0.35 * h ** 1.5
+            amp = 0.12 + 0.5 * h ** 1.5
             pleat = 0.6 * math.sin(17 * a + ph[3] + 2 * h) + 0.4 * math.sin(29 * a + 1.7 * h + ph[1]) + 0.25 * math.sin(53 * a + ph[2])
-            r = rb * (1 + 0.045 * amp * pleat)
+            r = rb * (1 + 0.10 * amp * pleat)
             row.append(bm.verts.new((r * math.cos(a), r * math.sin(a), z)))
         rows.append(row)
     for r0, r1 in zip(rows, rows[1:]):
@@ -207,12 +207,12 @@ def perp_any(d):
 
 def build():
     random.seed(21)
-    bract_m = leaf_tex("Poinsettia bract", base=(0.36, 0.008, 0.016), vein=(0.22, 0.004, 0.012), n_lat=9, slope=0.62,
-                       mid_w=0.03, lat_w=0.045, lat_k=0.55, edge=(0.30, 0.006, 0.014), rough=0.55, seed=2)
+    bract_m = leaf_tex("Poinsettia bract", base=(0.30, 0.003, 0.008), vein=(0.15, 0.002, 0.007), n_lat=9, slope=0.62,
+                       mid_w=0.03, lat_w=0.045, lat_k=0.55, edge=(0.21, 0.004, 0.009), rough=0.78, seed=2)
     bract_young = leaf_tex("Poinsettia young bract", base=(0.30, 0.012, 0.010), vein=(0.10, 0.06, 0.01), n_lat=8, slope=0.6,
-                           mid_w=0.035, lat_w=0.045, lat_k=0.45, edge=(0.16, 0.06, 0.01), rough=0.55, seed=4)
+                           mid_w=0.035, lat_w=0.045, lat_k=0.45, edge=(0.16, 0.06, 0.01), rough=0.75, seed=4)
     leaf_m = leaf_tex("Poinsettia leaf", base=(0.012, 0.055, 0.016), vein=(0.10, 0.17, 0.06), n_lat=9, slope=0.6,
-                      mid_w=0.03, lat_w=0.04, lat_k=0.5, edge=(0.01, 0.045, 0.012), rough=0.5, seed=6)
+                      mid_w=0.03, lat_w=0.04, lat_k=0.5, edge=(0.01, 0.045, 0.012), rough=0.62, seed=6)
     stem_m = xk.mat("Poinsettia stem", (0.06, 0.10, 0.03), rough=0.5)
     pet_m = xk.mat("Red-tinged petiole", (0.22, 0.04, 0.03), rough=0.5)
     cy_mats = (xk.mat("Cyathium green", (0.10, 0.20, 0.04), rough=0.5),
@@ -237,6 +237,17 @@ def build():
         p1 = p0 + out * 0.35 + Vector((0, 0, 0.08))
         p2 = Vector((H.x * 0.85, H.y * 0.85, H.z - 0.07))
         stems.append(xk.tube(f"Branch{hi}", [tuple(p0), tuple(p1), tuple(p2), tuple(H - Vector((0, 0, 0.004)))], 0.0035, stem_m, res=8, bevel_res=2))
+        # older, lower leaves along the branch (they hide the bare stems as on a real pot crop)
+        if hi:
+            for k, fr in enumerate((0.45, 0.7)):
+                q = p0.lerp(p1, 1.0) if fr < 0.6 else p1.lerp(p2, 0.5)
+                az = math.atan2(H.y, H.x) + (0.7 if k else -0.7) + random.uniform(-0.2, 0.2)
+                pd = dirv(az, math.radians(20)); pl = 0.04; pe = q + pd * pl
+                pets.append(xk.tube("Petiole", [tuple(q), tuple(q.lerp(pe, 0.5) + Vector((0, 0, 0.004))), tuple(pe)], 0.0016, pet_m, res=5, bevel_res=2))
+                L = random.uniform(0.12, 0.15)
+                lf = leaf_mesh("Leaf", L, L * 0.55, leaf_w, nu=22, nv=6, fold=0.1, curl=random.uniform(0.14, 0.22), thick=0.0004, m=leaf_m)
+                orient(lf, pe, dirv(az, math.radians(random.uniform(0, 12))), roll=math.radians(random.uniform(-12, 12)))
+                leaves.append(lf)
         # cyathia cluster at the head
         for k in range(7):
             if k == 0: c = H.copy()
@@ -247,9 +258,9 @@ def build():
             cyas += cyathium(c, d, cy_mats)
         # whorls of bracts (outer largest, nearly horizontal and drooping; inner smaller, more upright)
         outward = Vector((H.x, H.y, 0)).normalized() if out.length > 1e-4 else Vector((1, 0, 0))
-        whorls = [(7, 0.115, 0.050, (-4, 8), 0.12, bract_m, -0.006),
-                  (6, 0.085, 0.040, (12, 22), 0.07, bract_m, -0.003),
-                  (5, 0.050, 0.024, (30, 42), 0.03, bract_young, -0.0005)]
+        whorls = [(8, 0.125, 0.062, (-4, 8), 0.12, bract_m, -0.006),
+                  (6, 0.090, 0.047, (12, 22), 0.07, bract_m, -0.003),
+                  (5, 0.055, 0.028, (30, 42), 0.03, bract_young, -0.0005)]
         base_az = math.atan2(outward.y, outward.x)
         for wi, (n, L, W, elr, curl, mm, dz) in enumerate(whorls):
             for k in range(n):

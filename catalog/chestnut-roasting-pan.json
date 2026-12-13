@@ -1,0 +1,18 @@
+{
+ "slug": "chestnut-roasting-pan",
+ "name": "Chestnut Roasting Pan",
+ "category": "Mantel & Hearth",
+ "real_size": "Pan 250 mm dia x 55 mm deep, 12 mm holes; overall length ~820 mm; chestnuts ~30 mm",
+ "description": "Black cast-iron chestnut pan with a perforated base, cast rim lug and helper lug, long iron handle with a turned beech grip and hanging ring, holding a batch of X-scored sweet chestnuts whose roasted shells have curled open to show the golden kernel.",
+ "reference": "Traditional long-handled perforated chestnut roasting pans (open-fire / hearth type); Castanea sativa nuts",
+ "dims_m": [
+  0.8172,
+  0.252,
+  0.1441
+ ],
+ "tris": 100436,
+ "objects": 92,
+ "glb": "models/chestnut-roasting-pan.glb",
+ "thumb": "thumbs/chestnut-roasting-pan.jpg",
+ "blend": "blend/chestnut-roasting-pan.blend"
+}

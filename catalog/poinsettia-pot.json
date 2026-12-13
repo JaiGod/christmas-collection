@@ -1,0 +1,18 @@
+{
+ "slug": "poinsettia-pot",
+ "name": "Poinsettia in Foil-Wrapped Pot",
+ "category": "Holiday Plants",
+ "real_size": "approx. 48 cm tall x 52 cm wide, 15 cm (6 in) pot",
+ "description": "Potted red poinsettia: six branches ending in layered whorls of pinnately-veined red bracts around clusters of green cyathia with yellow nectar glands, dark-green ovate leaves on red-tinged petioles, soil, plastic grower pot and pleated gold-backed red foil wrap.",
+ "reference": "Euphorbia pulcherrima, standard 6-inch pot crop (extension service selection guides; RHS plant profile)",
+ "dims_m": [
+  0.5034,
+  0.5166,
+  0.4658
+ ],
+ "tris": 145836,
+ "objects": 9,
+ "glb": "models/poinsettia-pot.glb",
+ "thumb": "thumbs/poinsettia-pot.jpg",
+ "blend": "blend/poinsettia-pot.blend"
+}

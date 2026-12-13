@@ -8,9 +8,9 @@
  "dims_m": [
   0.42,
   0.2,
-  0.1623
+  0.1625
  ],
- "tris": 56302,
+ "tris": 98022,
  "objects": 24,
  "glb": "models/yule-log-cake.glb",
  "thumb": "thumbs/yule-log-cake.jpg",

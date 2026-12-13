@@ -1,0 +1,18 @@
+{
+ "slug": "fruitcake-stollen",
+ "name": "Stollen (Christstollen)",
+ "category": "Sweets & Treats",
+ "real_size": "Loaf approx. 30 cm (whole) x 12 cm x 6.5 cm, 1 kg; board 46 x 24 cm",
+ "description": "Folded German Christmas stollen thickly coated in powdered sugar, with the characteristic lengthwise fold ridge. The sliced end and two cut slices show the golden crumb, a buttery crust ring, rum raisins, candied peel, almonds and the round marzipan core.",
+ "reference": "Dresdner Christstollen, 1 kg loaf with marzipan log (Marzipanstollen)",
+ "dims_m": [
+  0.4605,
+  0.24,
+  0.0904
+ ],
+ "tris": 25618,
+ "objects": 5,
+ "glb": "models/fruitcake-stollen.glb",
+ "thumb": "thumbs/fruitcake-stollen.jpg",
+ "blend": "blend/fruitcake-stollen.blend"
+}

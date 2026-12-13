@@ -1,0 +1,18 @@
+{
+ "slug": "christmas-pudding",
+ "name": "Christmas Pudding",
+ "category": "Sweets & Treats",
+ "real_size": "Pudding 16 cm base x 9.5 cm tall (2-pint basin), on a 27 cm plate",
+ "description": "Dark steamed Christmas pudding with the basin-moulded dome shape, studded with raisins, currants, candied peel, glace cherries and almonds, topped with poured brandy-butter sauce drips and a holly sprig with red berries, on a cream porcelain plate.",
+ "reference": "Traditional British Christmas pudding steamed in a 2-pint (1.1 L) pudding basin",
+ "dims_m": [
+  0.271,
+  0.271,
+  0.1283
+ ],
+ "tris": 133296,
+ "objects": 21,
+ "glb": "models/christmas-pudding.glb",
+ "thumb": "thumbs/christmas-pudding.jpg",
+ "blend": "blend/christmas-pudding.blend"
+}

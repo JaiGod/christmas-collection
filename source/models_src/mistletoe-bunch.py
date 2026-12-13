@@ -175,9 +175,9 @@ def build():
             dd = (d * 0.35 + side).normalized()
             r = random.uniform(0.0036, 0.0043)
             c = p + dd * (r + 0.0012)
-            s = xk.prim("uv_sphere", "Berry", berry_m, radius=r, segments=18, ring_count=10)
+            s = xk.prim("uv_sphere", "Berry", berry_m, radius=r, segments=14, ring_count=8)
             s.location = c; berries.append(s)
-            sc = xk.prim("uv_sphere", "Scar", scar_m, radius=0.0007, segments=8, ring_count=5)
+            sc = xk.prim("uv_sphere", "Scar", scar_m, radius=0.0007, segments=6, ring_count=4)
             orient(sc, c + dd * r * 0.95, dd); sc.matrix_world = sc.matrix_world @ Matrix.Diagonal((0.4, 1, 1, 1))
             scars.append(sc)
 
@@ -196,15 +196,15 @@ def build():
                 ld = (Matrix.Rotation(ang, 3, plane) @ dn).normalized()
                 ld = (ld + Vector((0, 0, -0.15))).normalized()
                 L = random.uniform(0.042, 0.058); W = L * random.uniform(0.26, 0.32)
-                lf = leaf_mesh("Leaf", L, W, mistle_width, nu=22, nv=6, fold=0.12, curl=random.uniform(-0.03, 0.06),
+                lf = leaf_mesh("Leaf", L, W, mistle_width, nu=16, nv=4, fold=0.12, curl=random.uniform(-0.03, 0.06),
                                thick=0.0007, m=leaf_m)
                 orient(lf, end + ld * 0.001, ld, up=plane.cross(ld) if plane.cross(ld).z > 0 else -plane.cross(ld),
                        roll=math.radians(random.uniform(-20, 20)))
                 leaves.append(lf)
-            if random.random() < 0.55: berry_cluster(end, dn, random.choice((1, 2, 3)))
+            if random.random() < 0.4: berry_cluster(end, dn, random.choice((1, 2, 3)))
             return
         nkids = 3 if random.random() < 0.25 else 2
-        if random.random() < 0.8: berry_cluster(end, dn, random.choice((2, 3, 3, 4)))
+        if random.random() < 0.65: berry_cluster(end, dn, random.choice((2, 2, 3, 4)))
         new_plane = dn.cross(plane).normalized()  # decussate: next fork rotated 90 degrees
         for k in range(nkids):
             if nkids == 2: ang = math.radians(random.uniform(26, 38)) * (1 if k else -1)

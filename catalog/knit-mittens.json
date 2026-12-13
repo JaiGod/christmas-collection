@@ -1,0 +1,18 @@
+{
+ "slug": "knit-mittens",
+ "name": "Nordic Knit Mittens",
+ "category": "Santa & Winter",
+ "real_size": "each mitten ~0.27 m long x 0.105 m wide (0.145 m incl. thumb) x 0.025 m thick, adult medium",
+ "description": "Pair of red-and-cream stranded-colourwork wool mittens with eight-petal Selbu stars, peerie bands, lice-pattern palms and thumbs, side checker ladders and k2p2 ribbed cuffs.",
+ "reference": "Traditional Selbu / Norwegian stranded mittens (adult M: 8 in hand circumference, 7.5 in hand length, 2.75 in cuff; fingering wool at 8 sts/in)",
+ "dims_m": [
+  0.3546,
+  0.3228,
+  0.0288
+ ],
+ "tris": 51096,
+ "objects": 8,
+ "glb": "models/knit-mittens.glb",
+ "thumb": "thumbs/knit-mittens.jpg",
+ "blend": "blend/knit-mittens.blend"
+}
