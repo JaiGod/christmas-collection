@@ -51,8 +51,7 @@ def ribbon_texture():
     v = (np.arange(h) / (h - 1))[:, None]
     red = np.array([0.36, 0.012, 0.02]); gold = np.array([0.75, 0.52, 0.16])
     rng = np.random.default_rng(3)
-    weave = 0.92 + 0.08 * ((np.arange(w)[None, :] + np.arange(h)[:, None]) % 2)
-    img[..., :3] = red * weave[..., None]
+    img[..., :3] = red * (0.94 + 0.06 * rng.random((h, w, 1)))
     edge = (v < 0.07) | (v > 0.93)
     img[..., :3] = np.where(edge[..., None], gold * (0.9 + 0.1 * rng.random((h, w, 1))), img[..., :3])
     thin = ((v > 0.10) & (v < 0.12)) | ((v > 0.88) & (v < 0.90))
@@ -85,12 +84,12 @@ def build():
     step = 2  # every 2 cm
     for i in range(0, n, step):
         T, U, Y = frame(C, i)
-        for k in range(4):
+        for k in range(5):
             a = rng.uniform(0, 2 * math.pi) if k else (i * 1.3)
             rad = U * math.cos(a) + Y * math.sin(a)
             if rad.y > 0.6: rad = (rad - Y * 0.8).normalized()   # fewer to the wall side
             dirn = (rad * rng.uniform(0.75, 1.0) + T * rng.uniform(0.25, 0.6) * (1 if i < n / 2 else -1)).normalized()
-            H.pine_tuft(g, rng, C[i] + rad * 0.004, dirn, rng.uniform(0.04, 0.06), 0, [1, 2, 3], needle_len=0.095, spacing=0.012)
+            H.pine_tuft(g, rng, C[i] + rad * 0.004, dirn, (rng.uniform(0.04, 0.06) if k < 3 else rng.uniform(0.025, 0.04)), 0, [1, 2, 3], needle_len=0.095, spacing=0.012)
     g.build("White pine", pm)
 
     # --- ribbon spiralling through the garland, puffing out between tuck points

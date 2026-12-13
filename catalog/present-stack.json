@@ -1,0 +1,18 @@
+{
+ "slug": "present-stack",
+ "name": "Stack of Presents",
+ "category": "Gifts & Cards",
+ "real_size": "Bottom 32 x 24 x 12 cm, middle 22 x 17 x 10 cm, top 13 x 13 x 11 cm; stack ~36 cm tall",
+ "description": "Three wrapped presents of different sizes stacked and turned at slight angles: tartan paper with 1 in red satin ribbon, candy-stripe paper with a 5/8 in green band, navy snowflake paper with 5/8 in red ribbon and a tied bow. Real folded ends, back seams, tape.",
+ "reference": "Common gift-box sizes (shirt/sweater box, mid box, small cube box), standard hand gift-wrap folds, 1 in and 5/8 in double-face satin ribbon",
+ "dims_m": [
+  0.3232,
+  0.2424,
+  0.3768
+ ],
+ "tris": 20788,
+ "objects": 57,
+ "glb": "models/present-stack.glb",
+ "thumb": "thumbs/present-stack.jpg",
+ "blend": "blend/present-stack.blend"
+}

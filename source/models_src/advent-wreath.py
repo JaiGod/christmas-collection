@@ -71,7 +71,7 @@ def build():
         xk.prim("cylinder", "Collar %d" % i, brass, loc=(x, y, 0.012), radius=0.009, depth=0.012, vertices=24)
 
     # --- candles (week 3 / Gaudete: violet 1, violet 2, rose lit; violet 4 still new)
-    violet = (0.11, 0.012, 0.22); rose = (0.85, 0.36, 0.50)
+    violet = (0.11, 0.012, 0.22); rose = (0.80, 0.22, 0.38)
     spec = [("Candle violet 1", violet, True, 0.050), ("Candle violet 2", violet, True, 0.032),
             ("Candle rose", rose, True, 0.014), ("Candle violet 4", violet, False, 0.0)]
     for (x, y), (nm, col, lit, burn) in zip(cups, spec):

@@ -153,7 +153,7 @@ def pine_tuft(mb, rng, base, D, L, twig_mi, mis, needle_len=0.085, spacing=0.009
         fd = (T * math.cos(a) + rad * math.sin(a)).normalized()
         for k in range(5):
             jj = _perp(fd); kk = fd.cross(jj); q = 2 * math.pi * k / 5
-            d = (fd + (jj * math.cos(q) + kk * math.sin(q)) * rng.uniform(0.06, 0.2)).normalized()
+            d = (fd + (jj * math.cos(q) + kk * math.sin(q)) * rng.uniform(0.1, 0.28)).normalized()
             w = _perp(d)
             Ln = needle_len * rng.uniform(0.8, 1.15)
             needle(mb, p, d, w, Ln, 0.00055, 0.00045, rng.choice(mis), mid=0.3,
@@ -243,6 +243,7 @@ def berry_cluster(mb, rng, base, D, n, berry_mi, dot_mi, stem_mi, r=0.005, sprea
 
 def ribbon(mb, pts, ups, width, thick, mi, wscale=None, notch_start=False, notch_end=False, cup=0.12, uv_tile=0.1):
     """Ribbon with real thickness swept along pts. Section has a centre rib so it can cup and be V-notched.
+    Faces and edge walls use separate vertices so the thin edges stay crisp under smooth shading.
     ups: width direction per point (will be orthogonalised)."""
     n = len(pts); verts = []; vuv = []; faces = []; acc = 0.0
     for i, p in enumerate(pts):
@@ -255,17 +256,19 @@ def ribbon(mb, pts, ups, width, thick, mi, wscale=None, notch_start=False, notch
         if notch_start and i == 0: back = -h * 0.9
         M = p - T * back + Nn * (cup * h * 0.3)
         sec = [p - Wd * h, M, p + Wd * h]
-        u = acc / uv_tile
-        for s, vv in zip(sec, (0.0, 0.5, 1.0)):
-            verts.append(s + Nn * thick * 0.5); vuv.append((u, vv))
-        for s, vv in zip(reversed(sec), (1.0, 0.5, 0.0)):
-            verts.append(s - Nn * thick * 0.5); vuv.append((u, vv))
+        u = acc / uv_tile; tn = Nn * thick * 0.5
+        top = [s + tn for s in sec]; bot = [s - tn for s in sec]
+        # 0-2 top, 3-5 bottom, 6-7 left wall (top,bot), 8-9 right wall (top,bot)
+        verts += top + bot + [top[0], bot[0], top[2], bot[2]]
+        vuv += [(u, 0.0), (u, 0.5), (u, 1.0), (u, 0.0), (u, 0.5), (u, 1.0), (u, 0.0), (u, 0.0), (u, 1.0), (u, 1.0)]
+    S = 10
     for i in range(n - 1):
-        for k in range(6):
-            a, b = i * 6 + k, i * 6 + (k + 1) % 6
-            faces.append((a, b, b + 6, a + 6))
-    for o in (0, (n - 1) * 6):
-        faces.append((o + 0, o + 1, o + 4, o + 5)); faces.append((o + 1, o + 2, o + 3, o + 4))
+        a, b = i * S, (i + 1) * S
+        faces += [(a, a + 1, b + 1, b), (a + 1, a + 2, b + 2, b + 1),
+                  (a + 3, b + 3, b + 4, a + 4), (a + 4, b + 4, b + 5, a + 5),
+                  (a + 6, b + 6, b + 7, a + 7), (a + 8, a + 9, b + 9, b + 8)]
+    for o in (0, (n - 1) * S):
+        faces.append((o + 0, o + 1, o + 4, o + 3)); faces.append((o + 1, o + 2, o + 5, o + 4))
     mb.add(verts, faces, mi, vuv)
 
 def greens_mats():

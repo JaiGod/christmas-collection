@@ -22,9 +22,9 @@ def build():
     plaid = xk.image_mat("Wrapping paper - tartan", wg.paper_plaid(), rough=0.55)
     stripe = xk.image_mat("Wrapping paper - candy stripe", wg.paper_stripes(), rough=0.4, coat=0.2)
     navy = xk.image_mat("Wrapping paper - navy snowflake", wg.paper_navy_dots(), rough=0.45, coat=0.15)
-    red = wg.satin("Satin ribbon - red", (0.42, 0.015, 0.025))
+    red = wg.satin("Satin ribbon - red", (0.36, 0.008, 0.015))
     green = wg.satin("Satin ribbon - green", (0.03, 0.20, 0.07))
-    red2 = wg.satin("Satin ribbon - red (top)", (0.45, 0.02, 0.03))
+    red2 = wg.satin("Satin ribbon - red (top)", (0.38, 0.01, 0.018))
 
     _, z1 = wg.wrapped_box("Bottom_", 0.32, 0.24, 0.12, plaid, red, w=0.025, tile=0.12, loc=(0, 0, 0), rotz=0.0)
     _, z2 = wg.wrapped_box("Middle_", 0.22, 0.17, 0.10, stripe, green, w=0.016, bands=("y",), band_shift=(0.05, 0.0),

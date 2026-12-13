@@ -9,7 +9,7 @@ from mathutils import Vector
 import xk
 
 META = dict(name="Tabletop Christmas Tree", category="Trees & Greenery",
-            real_size="~91 cm tall incl. star, ~52 cm wide; pot 23 cm dia x 20 cm",
+            real_size="~93 cm tall incl. star, ~60 cm wide; pot 23 cm dia x 20 cm",
             description="Decorated 3 ft tabletop fir in a burlap-sack pot tied with jute: whorled branch tiers with "
                         "side branchlets and two-ranked needles, 60 mm glass baubles on wire hooks and a gold star.",
             reference="3 ft 'tree in burlap base' tabletop firs (National Tree Co./Puleo class, ~36 in x 20 in) "

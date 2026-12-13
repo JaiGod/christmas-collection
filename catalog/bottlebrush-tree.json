@@ -1,7 +1,7 @@
 {
  "slug": "bottlebrush-tree",
  "name": "Sisal Bottlebrush Tree",
- "category": "Trees & Greenery",
+ "category": "Trees & Toppers",
  "real_size": "30 cm tall, 13 cm wide brush, 7 cm turned base",
  "description": "Green dyed-sisal bottlebrush tree: thousands of fibres radiating from a twisted wire core, trimmed to a cone, white flocked tips, on a turned beech spool base.",
  "reference": "Vintage/Creative Co-Op style sisal bottle brush trees with wood base (6 in round x 12 in tall class)",
@@ -10,8 +10,8 @@
   0.1436,
   0.3013
  ],
- "tris": 118108,
- "objects": 265,
+ "tris": 116908,
+ "objects": 205,
  "glb": "models/bottlebrush-tree.glb",
  "thumb": "thumbs/bottlebrush-tree.jpg",
  "blend": "blend/bottlebrush-tree.blend"

@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-snowflake-ornament",
+ "name": "Wooden Snowflake Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "90 mm across the points, 3 mm thick (plus ~35 mm twine loop)",
+ "description": "Six-fold laser-cut birch plywood snowflake with charred cut edges, branched arms, hexagonal hub and a jute twine hanger through a 3 mm hole.",
+ "reference": "Laser-cut 3 mm Baltic birch plywood snowflake ornaments (typically 3-4 in / 75-100 mm), e.g. Epilog Sample Club plywood snowflakes",
+ "dims_m": [
+  0.0774,
+  0.0069,
+  0.1224
+ ],
+ "tris": 9534,
+ "objects": 6,
+ "glb": "models/wooden-snowflake-ornament.glb",
+ "thumb": "thumbs/wooden-snowflake-ornament.jpg",
+ "blend": "blend/wooden-snowflake-ornament.blend"
+}

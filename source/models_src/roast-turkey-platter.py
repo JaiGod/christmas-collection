@@ -34,7 +34,7 @@ def skin_material():
     H, W = 512, 1024
     n1 = fbm(H, W, (6, 14, 40), (1, .5, .25), seed=1)
     n2 = fbm(H, W, (24, 60, 160), (1, .6, .5), seed=2)
-    light = np.array([0.50, 0.24, 0.06]); mid = np.array([0.30, 0.11, 0.024]); dark = np.array([0.11, 0.035, 0.008])
+    light = np.array([0.50, 0.17, 0.035]); mid = np.array([0.28, 0.075, 0.014]); dark = np.array([0.095, 0.024, 0.006])
     t = np.clip((n1 - 0.30) / 0.45, 0, 1)[..., None]
     col = light * (1 - t) + mid * t
     d = np.clip((n2 - 0.55) / 0.25, 0, 1)[..., None] ** 1.2      # browned blisters
@@ -43,7 +43,7 @@ def skin_material():
     pep = ndimage.binary_dilation(pep, iterations=1)
     col[pep] = col[pep] * 0.35
     rgba = np.concatenate([np.clip(col, 0, 1), np.ones((H, W, 1))], 2).astype(np.float32)
-    m = xk.image_mat("Turkey skin", rgba, rough=0.38, coat=0.35)
+    m = xk.image_mat("Turkey skin", rgba, rough=0.42, coat=0.18)
     return m
 
 def bumpy(x, y, z, k=1.0):
@@ -124,8 +124,8 @@ def rosemary(bm_stem_pts, bm, base, direction, length, z, seed):
             az = math.atan2(d.y, d.x) + ang
             el = math.radians(r.uniform(10, 45)) * (1 if (i + (sgn > 0)) % 2 else 0.4)
             nd = Vector((math.cos(el) * math.cos(az), math.cos(el) * math.sin(az), math.sin(el)))
-            L = r.uniform(0.010, 0.017) * (1 - 0.45 * t)
-            add_ellipsoid(bm, p + nd * L * 0.5, (L * 0.5, 0.0009, 0.00055), frame(nd), u=6, v=4)
+            L = r.uniform(0.013, 0.021) * (1 - 0.4 * t)
+            add_ellipsoid(bm, p + nd * L * 0.5, (L * 0.5, 0.0011, 0.0006), frame(nd), u=6, v=4)
 
 def sage_leaf(bm, center, ang, L, z, tilt=0.15):
     d = Vector((math.cos(ang), math.sin(ang), tilt)).normalized()
@@ -140,7 +140,7 @@ def build():
     gold = xk.mat("Platter gold band", (0.78, 0.60, 0.30), rough=0.25, metal=1.0)
     cran = xk.mat("Cranberry", (0.33, 0.012, 0.02), rough=0.18, coat=0.6, sss=0.05)
     cran_dark = xk.mat("Cranberry dark", (0.17, 0.008, 0.015), rough=0.2, coat=0.6)
-    rose_m = xk.mat("Rosemary needle", (0.04, 0.085, 0.04), rough=0.5)
+    rose_m = xk.mat("Rosemary needle", (0.055, 0.12, 0.05), rough=0.45)
     stem_m = xk.mat("Rosemary stem", (0.12, 0.10, 0.05), rough=0.7)
     sage_m = xk.mat("Sage leaf", (0.17, 0.22, 0.13), rough=0.75, sheen=0.6)
     juice = xk.mat("Pan juices", (0.16, 0.06, 0.015), rough=0.05, coat=1.0)
@@ -165,7 +165,7 @@ def build():
     body = sphere_obj("Turkey body", skin, 96, 64)
     a, b = 0.145, 0.108
     for v in body.data.vertices:
-        u, s, w = v.co.x, v.co.y, v.co.z
+        u, s, w = v.co.z, v.co.y, -v.co.x   # poles at neck/tail ends, hidden by flap & tail
         x = a * u
         y = b * s * (1 - 0.22 * max(0, -u) ** 2) * (1 - 0.10 * max(0, u) ** 3)
         if w >= 0:
@@ -208,10 +208,10 @@ def build():
         place_along(bo, knee, tip)
         # tucked wing: upper (drumette) against the shoulder, flat segment folded back, tip under the back
         w1 = sphere_obj("Wing upper", skin, 32, 20)
-        w1.scale = (0.055, 0.024, 0.028); w1.location = (0.072, sg * 0.098, 0.050)
+        w1.scale = (0.052, 0.020, 0.026); w1.location = (0.070, sg * 0.094, 0.046)
         w1.rotation_euler = (sg * math.radians(-20), math.radians(-8), sg * math.radians(18))
         w2 = sphere_obj("Wing flat", skin, 32, 20)
-        w2.scale = (0.050, 0.016, 0.022); w2.location = (0.030, sg * 0.108, 0.030)
+        w2.scale = (0.046, 0.013, 0.020); w2.location = (0.034, sg * 0.100, 0.028)
         w2.rotation_euler = (sg * math.radians(-30), math.radians(12), sg * math.radians(-8))
 
     # butcher's twine: figure-eight loop binding the two knuckles, with knot and cut ends

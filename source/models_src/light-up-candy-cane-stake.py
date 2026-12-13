@@ -9,7 +9,7 @@ import xk
 from mathutils import Vector
 
 META = dict(name="Light-Up Candy Cane Pathway Stake", category="Outdoor Decor",
-            real_size="71 cm tall overall (28 in), 32 mm tube, 16 cm hook width, 15 cm ground spike",
+            real_size="68 cm tall overall (~27 in), 32 mm tube, 16 cm hook width, 15 cm ground spike",
             description="Translucent striped plastic candy-cane path light with internal lamp glow, black ground spike with cord grommet and lead cord.",
             reference="Common 28 in lighted candy cane pathway marker / lawn stake sets (Northlight, Gemmy, Brite Star)")
 

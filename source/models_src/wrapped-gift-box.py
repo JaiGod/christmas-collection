@@ -269,7 +269,7 @@ def wrapped_box(prefix, L, D, H, paper, rib_m, w=0.025, t=0.0003, bands=("x", "y
                 (D / 2 - d2, zb + d2), (-D / 2 + d2, zb + d2)]
         sheet(f"{prefix}BotFlap{sgn}", botf, ('x', sgn), ex + 0.00075, paper, thick=0.0003, tile=tile, uvoff=(0.57, 0.12))
         if tape:
-            tw, th = 0.045, 0.019
+            tw, th = 0.032, 0.019
             zt = zb + d2
             tp = [(-tw / 2, zt - th / 2), (tw / 2, zt - th / 2), (tw / 2, zt + th / 2), (-tw / 2, zt + th / 2)]
             sheet(f"{prefix}Tape{sgn}", tp, ('x', sgn), ex + 0.00105, TAPE(), thick=0.00005)
@@ -325,11 +325,11 @@ def wrapped_box(prefix, L, D, H, paper, rib_m, w=0.025, t=0.0003, bands=("x", "y
 _tape = {}
 def TAPE():
     if "m" not in _tape or _tape["m"].name not in bpy.data.materials:
-        _tape["m"] = xk.mat("Clear tape", (0.92, 0.92, 0.88), rough=0.18, alpha=0.12)
+        _tape["m"] = xk.mat("Clear tape", (0.92, 0.92, 0.88), rough=0.3, alpha=0.1)
     return _tape["m"]
 
 def satin(name, color):
-    return xk.mat(name, color, rough=0.3, sheen=0.15, coat=0.1)
+    return xk.mat(name, color, rough=0.3, sheen=0.08, coat=0.08)
 
 # ------------------------------------------------------------------ this model
 def build():

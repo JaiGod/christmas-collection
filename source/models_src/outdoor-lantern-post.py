@@ -8,7 +8,7 @@ import xk
 from mathutils import Vector, Matrix
 
 META = dict(name="Victorian Lamppost with Garland", category="Outdoor Decor",
-            real_size="1.80 m tall, 26 cm square plinth, 75 mm fluted shaft, lantern 30 cm across the roof eave",
+            real_size="1.85 m tall, 26 cm square plinth, 75 mm fluted shaft, lantern 30 cm across the roof eave",
             description="Black cast-iron style garden lamppost with tapered four-pane lantern, glowing bulb, spiral pine garland and red ribbon bow.",
             reference="Miniature Victorian garden lamp posts 1.5-1.8 m (English Lampposts 'Countess', Black Country Metalworks) + standard 9 ft pine garland and 2.5 in wired ribbon bow")
 

@@ -7,7 +7,7 @@ import xk
 from mathutils import Vector, Matrix, Euler
 
 META = dict(name="Wooden Nativity Stable", category="Decor",
-            real_size="44 cm wide x 30 cm deep x 36 cm tall (stable); Joseph figure 12 cm",
+            real_size="44 x 28 cm base, 52 cm across thatch eaves, 46 cm tall to gable star; Joseph figure 14.5 cm with staff",
             description="Rustic post-and-plank wooden creche with a layered straw-thatch roof, gable star, straw-filled V-trough manger on X-legs, and simple carved painted figures of Mary, Joseph, the swaddled baby and a lying sheep.",
             reference="Tabletop wooden creche stables 10.5-16 in wide (Fontanini 10.5 in wooden stable, 16 in wooden nativity stables) for 4-5 in figures; Ostheimer-style simple carved figures")
 
