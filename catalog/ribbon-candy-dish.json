@@ -1,0 +1,18 @@
+{
+ "slug": "ribbon-candy-dish",
+ "name": "Ribbon Candy Dish",
+ "category": "Sweets & Treats",
+ "real_size": "Dish 180 mm diameter x 51 mm tall (heaped candy to 99 mm); each ribbon candy ~87 x 37 x 22 mm",
+ "description": "Footed cut-glass candy dish with diamond-point cutting and a sawtooth rim, piled with striped, looped ribbon candy.",
+ "reference": "Old-fashioned thin ribbon candy (22 mm pulled-sugar ribbon crimped into loops) in an American brilliant-style cut-glass candy bowl",
+ "dims_m": [
+  0.1792,
+  0.1792,
+  0.0989
+ ],
+ "tris": 74852,
+ "objects": 6,
+ "glb": "models/ribbon-candy-dish.glb",
+ "thumb": "thumbs/ribbon-candy-dish.jpg",
+ "blend": "blend/ribbon-candy-dish.blend"
+}

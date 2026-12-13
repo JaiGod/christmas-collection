@@ -1,0 +1,18 @@
+{
+ "slug": "panettone",
+ "name": "Panettone",
+ "category": "Sweets & Treats",
+ "real_size": "1 kg panettone: paper mould 180 mm dia x 110 mm, overall height approx. 167 mm",
+ "description": "Italian panettone in its tall corrugated paper baking mould with a printed border band. The domed top shows the opened cross score and a dark cracked crust; one 42-degree wedge has been cut through bread and paper and lies beside it, showing the airy yellow crumb with sultanas, candied orange peel and citron.",
+ "reference": "Traditional Milanese panettone, 1 kg size, in a 180 x 110 mm paper baking mould",
+ "dims_m": [
+  0.2999,
+  0.2033,
+  0.1705
+ ],
+ "tris": 78276,
+ "objects": 6,
+ "glb": "models/panettone.glb",
+ "thumb": "thumbs/panettone.jpg",
+ "blend": "blend/panettone.blend"
+}

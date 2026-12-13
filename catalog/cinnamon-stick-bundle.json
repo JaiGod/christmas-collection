@@ -1,0 +1,18 @@
+{
+ "slug": "cinnamon-stick-bundle",
+ "name": "Cinnamon Stick Bundle",
+ "category": "Wreaths & Greenery",
+ "real_size": "5 cassia quills ~100 mm long x 12 mm; bundle ~104 x 43 x 38 mm (L x W x H) incl. bow and star anise; star anise ~30 mm",
+ "description": "Five cassia cinnamon quills with double-scroll cut ends, bound with three wraps of red-and-white baker's twine tied in a bow, topped with an 8-pointed star anise showing its seeds.",
+ "reference": "Cassia (Cinnamomum cassia) quills sold as 4-inch decor sticks; 12-ply cotton baker's twine; Illicium verum star anise pods (~2.5-3.5 cm, 8 carpels, one seed each)",
+ "dims_m": [
+  0.1036,
+  0.0429,
+  0.0378
+ ],
+ "tris": 77860,
+ "objects": 3,
+ "glb": "models/cinnamon-stick-bundle.glb",
+ "thumb": "thumbs/cinnamon-stick-bundle.jpg",
+ "blend": "blend/cinnamon-stick-bundle.blend"
+}

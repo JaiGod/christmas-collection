@@ -1,0 +1,18 @@
+{
+ "slug": "popcorn-cranberry-garland",
+ "name": "Popcorn & Cranberry Garland",
+ "category": "Wreaths & Greenery",
+ "real_size": "61 pieces on ~1.05 m of thread, hung as a ~0.86 m wide x 0.33 m deep swag; popcorn 21-29 mm, cranberries ~15 x 13 mm, 0.5 mm cotton thread",
+ "description": "Hand-strung garland of irregular butterfly popcorn and fresh glossy cranberries on white cotton thread in a 3-popcorn / 1-cranberry repeat, with knotted hanging loops at both ends.",
+ "reference": "Traditional homemade popcorn-cranberry tree garland (needle + heavy cotton thread); butterfly popcorn kernel morphology; American cranberry fruit size ~1.3-1.7 cm",
+ "dims_m": [
+  0.8588,
+  0.0269,
+  0.3292
+ ],
+ "tris": 55212,
+ "objects": 1,
+ "glb": "models/popcorn-cranberry-garland.glb",
+ "thumb": "thumbs/popcorn-cranberry-garland.jpg",
+ "blend": "blend/popcorn-cranberry-garland.blend"
+}

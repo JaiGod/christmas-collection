@@ -1,0 +1,18 @@
+{
+ "slug": "village-skating-pond",
+ "name": "Village Skating Pond",
+ "category": "Christmas Village",
+ "real_size": "232 x 172 mm oval base (about 9.1 x 6.8 in), 114 mm tall to the lamp finial; adult skaters 52 mm",
+ "description": "Village accessory: sculpted snowy oval base with a recessed glossy ice pond scored with skate tracks, raised snow banks, three snow-laden fir trees, a snow-covered slatted park bench, a Victorian lamp post with glowing lantern and ladder bar, and three skaters on figure skates (woman with fur-trimmed coat and outstretched arms, man in top hat skating hands-behind-back, child mid-glide) with knit hats and scarves.",
+ "reference": "Generic Christmas village skating-pond accessory (Lemax/Dept-56 style scale, ~1:32 figures)",
+ "dims_m": [
+  0.232,
+  0.172,
+  0.1137
+ ],
+ "tris": 51840,
+ "objects": 195,
+ "glb": "models/village-skating-pond.glb",
+ "thumb": "thumbs/village-skating-pond.jpg",
+ "blend": "blend/village-skating-pond.blend"
+}

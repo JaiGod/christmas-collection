@@ -1,0 +1,18 @@
+{
+ "slug": "village-cottage",
+ "name": "Village Cottage",
+ "category": "Christmas Village",
+ "real_size": "171 mm tall x 169 mm wide x 125 mm deep (about 6.7 x 6.7 x 4.9 in)",
+ "description": "Lighted porcelain village cottage: hollow brick ground floor and jettied half-timbered upper storey (joist ends, studs, rails and braces), leaded diamond-pane windows glowing amber with oak mullions and snowy sills, plank door with strap hinges, wreath and wall lantern under a snow-topped porch hood, steep shingle roof under thick glazed snow and icicles, external brick chimney with two clay pots, snowy base with shovelled path, picket fence, fir tree and shrubs; cord hole in the back wall.",
+ "reference": "Generic lighted Tudor-style Christmas village cottage (Lemax Caddington / Dept-56 style, ~6.5 in tall)",
+ "dims_m": [
+  0.169,
+  0.125,
+  0.171
+ ],
+ "tris": 48502,
+ "objects": 351,
+ "glb": "models/village-cottage.glb",
+ "thumb": "thumbs/village-cottage.jpg",
+ "blend": "blend/village-cottage.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-spinning-top",
+ "name": "Wooden Spinning Top",
+ "category": "Toys",
+ "real_size": "56 mm body diameter x 78 mm tall (point to knob), spindle 8.4 mm diameter",
+ "description": "Lathe-turned beech spinning top with a twirl spindle and knurled knob, lacquered in red, green and gold bands divided by scribed turning grooves, with a bare polished hardwood point.",
+ "reference": "Traditional European turned wooden twirl tops (e.g. Mader Kreiselmanufaktur 45-55 mm classic tops, Erzgebirge painted tops): beech body, spindle handle, scribed bands",
+ "dims_m": [
+  0.0544,
+  0.0544,
+  0.0637
+ ],
+ "tris": 15936,
+ "objects": 1,
+ "glb": "models/wooden-spinning-top.glb",
+ "thumb": "thumbs/wooden-spinning-top.jpg",
+ "blend": "blend/wooden-spinning-top.blend"
+}

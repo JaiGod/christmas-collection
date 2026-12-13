@@ -1,0 +1,18 @@
+{
+ "slug": "ornament-storage-box",
+ "name": "Ornament Storage Box (12 baubles)",
+ "category": "Tree Ornaments",
+ "real_size": "326 x 248 x 92 mm overall (box 318 x 240 x 85 mm standing in its 40 mm lid), 70 mm baubles",
+ "description": "Kraft corrugated box with a 4 x 3 grid of slotted grey chipboard dividers holding twelve 70 mm glass baubles with crimped caps, standing in its upturned telescoping lid.",
+ "reference": "Classic 12-count (dozen) ornament box for 2 3/4 in balls and corrugated ornament storage boxes with cardboard dividers",
+ "dims_m": [
+  0.326,
+  0.248,
+  0.0916
+ ],
+ "tris": 52076,
+ "objects": 51,
+ "glb": "models/ornament-storage-box.glb",
+ "thumb": "thumbs/ornament-storage-box.jpg",
+ "blend": "blend/ornament-storage-box.blend"
+}

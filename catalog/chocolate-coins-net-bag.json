@@ -1,0 +1,18 @@
+{
+ "slug": "chocolate-coins-net-bag",
+ "name": "Chocolate Coins in Net Bag",
+ "category": "Sweets & Treats",
+ "real_size": "Coins 37 mm diameter x 5 mm; filled net bag ~125 mm long (incl. clips and tails) x 41 mm wide x 38 mm high",
+ "description": "Gold-foil milk-chocolate coins with a generic embossed star design, packed in a red diamond-mesh net bag closed with aluminium clips, with a few coins spilled on the table.",
+ "reference": "Typical 1.5 oz holiday chocolate-coin mesh bag (6 x ~37 mm foil-wrapped coins in tubular extruded netting with crimped aluminium clips)",
+ "dims_m": [
+  0.1254,
+  0.1187,
+  0.0443
+ ],
+ "tris": 129984,
+ "objects": 12,
+ "glb": "models/chocolate-coins-net-bag.glb",
+ "thumb": "thumbs/chocolate-coins-net-bag.jpg",
+ "blend": "blend/chocolate-coins-net-bag.blend"
+}

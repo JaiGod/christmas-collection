@@ -1,0 +1,18 @@
+{
+ "slug": "paper-bag-luminaria",
+ "name": "Paper Bag Luminarias (Farolitos)",
+ "category": "Candles & Lights",
+ "real_size": "each bag 15.2 x 8.9 cm, 22.9 cm tall after a 5 cm cuff; group approx. 58 cm wide",
+ "description": "Three New Mexico farolitos: brown kraft lunch bags with the serrated mouth folded outward into a 5 cm cuff, about 6 cm of sand in the bottom and a lit white votive candle glowing through the paper.",
+ "reference": "#6 kraft lunch / luminaria bag 6 x 3.5 x 11 in; traditional Santa Fe Christmas Eve farolito construction",
+ "dims_m": [
+  0.5815,
+  0.1857,
+  0.2298
+ ],
+ "tris": 62058,
+ "objects": 15,
+ "glb": "models/paper-bag-luminaria.glb",
+ "thumb": "thumbs/paper-bag-luminaria.jpg",
+ "blend": "blend/paper-bag-luminaria.blend"
+}

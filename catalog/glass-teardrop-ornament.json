@@ -1,0 +1,18 @@
+{
+ "slug": "glass-teardrop-ornament",
+ "name": "Glass Teardrop Indent Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "~123 mm tall incl. cap and loop (glass 113 mm), 60 mm max diameter",
+ "description": "Mouth-blown, silvered teardrop pointing down, lacquered turquoise, with a deep concave reflector indent painted with pink/white/gold rays and rings, crimped fluted cap and spring-wire hanger.",
+ "reference": "Vintage West-German teardrop reflector-indent glass ornaments (4.5-5 in) sold as 'Tr\u00e4ne Reflektor Einzug'",
+ "dims_m": [
+  0.0598,
+  0.0595,
+  0.125
+ ],
+ "tris": 65772,
+ "objects": 4,
+ "glb": "models/glass-teardrop-ornament.glb",
+ "thumb": "thumbs/glass-teardrop-ornament.jpg",
+ "blend": "blend/glass-teardrop-ornament.blend"
+}

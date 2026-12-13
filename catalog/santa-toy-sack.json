@@ -1,0 +1,18 @@
+{
+ "slug": "santa-toy-sack",
+ "name": "Santa's Toy Sack",
+ "category": "Santa & Winter",
+ "real_size": "sack about 55 x 50 cm, 63 cm to the frilled mouth; 77 cm tall with the presents (made from a 70 x 90 cm flat sack)",
+ "description": "Burlap sack gathered with a red velvet ribbon bow, its frilled mouth overflowing with wrapped presents, a peeking teddy bear and a toy drum, one gift tumbled out on the floor.",
+ "reference": "Two-panel burlap drawstring Santa sack (70 x 90 cm flat), real gift-box sizes, 30 cm teddy bear, 12 cm toy drum",
+ "dims_m": [
+  0.6668,
+  0.5443,
+  0.771
+ ],
+ "tris": 92840,
+ "objects": 59,
+ "glb": "models/santa-toy-sack.glb",
+ "thumb": "thumbs/santa-toy-sack.jpg",
+ "blend": "blend/santa-toy-sack.blend"
+}

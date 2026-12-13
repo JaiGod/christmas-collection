@@ -1,0 +1,18 @@
+{
+ "slug": "mince-pies-tray",
+ "name": "Mince Pies on a Cooling Rack",
+ "category": "Sweets & Treats",
+ "real_size": "Pies 68 mm across x 23 mm tall; rack 320 x 220 x 24 mm",
+ "description": "Six British mince pies with fluted shortcrust cases, crimped rims and 5-point star pastry lids, dark glossy mincemeat showing between the points, all dusted with icing sugar and cooling on a chromed wire rack with support rods and bent wire legs.",
+ "reference": "Traditional British star-topped mince pies (12-hole bun tin size) on a 32 x 22 cm cooling rack",
+ "dims_m": [
+  0.324,
+  0.224,
+  0.0478
+ ],
+ "tris": 48364,
+ "objects": 52,
+ "glb": "models/mince-pies-tray.glb",
+ "thumb": "thumbs/mince-pies-tray.jpg",
+ "blend": "blend/mince-pies-tray.blend"
+}

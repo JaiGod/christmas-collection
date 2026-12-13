@@ -1,0 +1,18 @@
+{
+ "slug": "marzipan-fruits-box",
+ "name": "Box of Marzipan Fruits",
+ "category": "Sweets & Treats",
+ "real_size": "Box tray 140 x 140 x 30 mm, lid 143 x 143 x 31 mm (set 143 x 178 x 147 mm with lid propped); fruits 22-33 mm in 32 mm paper cups",
+ "description": "Gift box of 16 hand-shaped marzipan fruits - strawberries with seeds, blushed pears, dimpled oranges and bananas - each in a pleated paper cup, with the gold-printed lid propped behind the tray.",
+ "reference": "Classic 16-piece marzipan fruit gift box (approx. 14 x 14 cm tray, ~15 g pieces, 4 x 4 grid)",
+ "dims_m": [
+  0.1434,
+  0.1776,
+  0.1467
+ ],
+ "tris": 128088,
+ "objects": 210,
+ "glb": "models/marzipan-fruits-box.glb",
+ "thumb": "thumbs/marzipan-fruits-box.jpg",
+ "blend": "blend/marzipan-fruits-box.blend"
+}

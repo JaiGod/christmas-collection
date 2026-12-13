@@ -1,0 +1,18 @@
+{
+ "slug": "cast-iron-tree-stand",
+ "name": "Cast-Iron Tree Stand",
+ "category": "Trees & Toppers",
+ "real_size": "43 cm foot circle (38 cm wide), 16.5 cm tall, 17.4 cm bowl rim diameter",
+ "description": "Vintage painted cast-iron Christmas tree stand: red enamel water bowl with a trunk spike, gold-lined rim, three splayed green cast legs on pad feet, and three wing-head clamp screws threaded through cast rim bosses to grip the trunk.",
+ "reference": "Antique/vintage American & German painted cast-iron tree stands (1920s-1950s), typically 14-18 in leg spread, 6-8 in tall, three thumb-screw clamps",
+ "dims_m": [
+  0.3784,
+  0.3365,
+  0.1655
+ ],
+ "tris": 24290,
+ "objects": 25,
+ "glb": "models/cast-iron-tree-stand.glb",
+ "thumb": "thumbs/cast-iron-tree-stand.jpg",
+ "blend": "blend/cast-iron-tree-stand.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "wooden-snowshoes",
+ "name": "Wooden Snowshoes",
+ "category": "Santa & Winter",
+ "real_size": "each shoe 0.254 m x 0.914 m (10 x 36 in); pair laid side by side 0.56 m x 0.91 m, 0.09 m tall at the bindings",
+ "description": "Pair of Huron-pattern bent-ash snowshoes with hexagonal rawhide webbing (heavy in the centre, fine at toe and heel), mortised crossbars, toe cord and toe hole, bolted & wrapped tail, and leather toe-cup / heel-strap bindings with brass buckles.",
+ "reference": "Traditional Huron / Michigan wooden snowshoes (e.g. GV / Northern Toboggan 10x36): steam-bent white ash, rawhide 'babiche' webbing, 2 crossbars, ~2 in toe upturn",
+ "dims_m": [
+  0.558,
+  0.914,
+  0.0928
+ ],
+ "tris": 79592,
+ "objects": 40,
+ "glb": "models/wooden-snowshoes.glb",
+ "thumb": "thumbs/wooden-snowshoes.jpg",
+ "blend": "blend/wooden-snowshoes.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "linzer-cookies-tin",
+ "name": "Linzer Cookies in a Tin",
+ "category": "Sweets & Treats",
+ "real_size": "Tin 210 mm dia (213 mm at base seam) x 60 mm; lid 211 mm dia x 17.5 mm; cookies 58 mm dia x 10 mm; overall 207 mm tall with the lid leaning",
+ "description": "Round lithographed cookie tin with seamed base, stepped neck, rolled bead and gold-lacquered interior, its lid leaning against the back. Inside, four stacked layers of Linzer sandwich cookies with fluted edges, icing-sugar-dusted tops and glossy raspberry jam showing through circle, heart and star windows; two more cookies sit beside the tin.",
+ "reference": "Generic Danish-style 210 mm round biscuit tin; Austrian Linzer Augen sandwich cookies",
+ "dims_m": [
+  0.2851,
+  0.2922,
+  0.2066
+ ],
+ "tris": 118080,
+ "objects": 32,
+ "glb": "models/linzer-cookies-tin.glb",
+ "thumb": "thumbs/linzer-cookies-tin.jpg",
+ "blend": "blend/linzer-cookies-tin.blend"
+}

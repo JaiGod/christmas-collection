@@ -1,0 +1,18 @@
+{
+ "slug": "velvet-tree-skirt",
+ "name": "Velvet Tree Skirt",
+ "category": "Trees & Toppers",
+ "real_size": "125 cm overall diameter (48 in skirt + fur roll), 13 cm centre hole, 7 cm wide fur trim",
+ "description": "Round red velveteen tree skirt laid on the floor with soft folds, a centre opening for the trunk, a back slit to wrap it round the stand, and a plush white faux-fur hem.",
+ "reference": "Standard 48 in velveteen Christmas tree skirts with white faux-fur trim (retail examples from Northlight, Kurt Adler, National Tree Co.)",
+ "dims_m": [
+  1.248,
+  1.2446,
+  0.0683
+ ],
+ "tris": 118396,
+ "objects": 2,
+ "glb": "models/velvet-tree-skirt.glb",
+ "thumb": "thumbs/velvet-tree-skirt.jpg",
+ "blend": "blend/velvet-tree-skirt.blend"
+}

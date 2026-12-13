@@ -1,0 +1,18 @@
+{
+ "slug": "knit-earmuffs",
+ "name": "Knit Earmuffs",
+ "category": "Santa & Winter",
+ "real_size": "0.23 m wide x 0.21 m tall x 0.115 m deep; fluffy muffs ~114 mm across, headband 28 mm wide",
+ "description": "Cream faux-fur earmuffs joined by a red stockinette-knit covered headband with a cream dotted peerie band; tufted plush pads with soft sheen.",
+ "reference": "Common adult faux-fur earmuffs with knitted headband cover (muffs ~4 in / 10-11 cm across, band ~1 in wide, adjustable steel band inside)",
+ "dims_m": [
+  0.2283,
+  0.1145,
+  0.2086
+ ],
+ "tris": 51692,
+ "objects": 3,
+ "glb": "models/knit-earmuffs.glb",
+ "thumb": "thumbs/knit-earmuffs.jpg",
+ "blend": "blend/knit-earmuffs.blend"
+}

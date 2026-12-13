@@ -1,0 +1,18 @@
+{
+ "slug": "santa-boots",
+ "name": "Santa Boots (pair)",
+ "category": "Santa & Winter",
+ "real_size": "each boot about 31 cm long x 12 cm wide (17 cm across the fur cuff) x 40 cm tall, men's US 11",
+ "description": "Knee-high black leather Santa boots with rolled white faux-fur cuffs, ankle straps with square gold buckles, rubber soles and 2.5 cm stacked heels.",
+ "reference": "Men's Santa Claus costume boots (knee-high black leather/vinyl, faux-fur cuff, buckle strap), sized on a US men's 11 last",
+ "dims_m": [
+  0.3868,
+  0.48,
+  0.401
+ ],
+ "tris": 139224,
+ "objects": 24,
+ "glb": "models/santa-boots.glb",
+ "thumb": "thumbs/santa-boots.jpg",
+ "blend": "blend/santa-boots.blend"
+}

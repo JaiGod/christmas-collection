@@ -1,0 +1,18 @@
+{
+ "slug": "village-church",
+ "name": "Village Church",
+ "category": "Christmas Village",
+ "real_size": "245 mm tall x 128 mm wide x 175 mm deep (about 9.6 x 5 x 6.9 in)",
+ "description": "Lighted porcelain village church: stone-painted hollow nave with three lancet stained-glass windows per side between stepped buttresses, front bell tower with arched oak door, wreath, rose window, clock, louvred belfry, corner pinnacles, slate spire and gilt cross; glazed snow on every roof and ledge with icicles, snowy base with shovelled path, lamp post and two fir trees; cord hole in the back wall.",
+ "reference": "Generic lighted porcelain Christmas village church (Lemax/Dept-56 style collectible, ~9 in tall)",
+ "dims_m": [
+  0.128,
+  0.175,
+  0.245
+ ],
+ "tris": 54064,
+ "objects": 255,
+ "glb": "models/village-church.glb",
+ "thumb": "thumbs/village-church.jpg",
+ "blend": "blend/village-church.blend"
+}

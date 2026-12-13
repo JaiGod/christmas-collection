@@ -1,0 +1,18 @@
+{
+ "slug": "dried-orange-garland",
+ "name": "Dried Orange & Bay Leaf Garland",
+ "category": "Wreaths & Greenery",
+ "real_size": "9 slices (64-73 mm, ~3.6 mm thick) + 8 fans of 3 bay leaves (56-74 mm) on ~0.9 m of 2.5 mm jute, hung as a ~0.78 m wide x 0.33 m deep swag",
+ "description": "Oven-dried orange rounds showing zest, pith ring, translucent segments and membranes, stitched twice through the top onto 2-ply jute twine, with fans of three dried bay leaves between them.",
+ "reference": "Homemade dried-citrus garland (oranges sliced ~6 mm, dried at ~90-120 C); dried Laurus nobilis leaves; 2-ply natural jute garden twine",
+ "dims_m": [
+  0.7816,
+  0.0769,
+  0.3344
+ ],
+ "tris": 90932,
+ "objects": 3,
+ "glb": "models/dried-orange-garland.glb",
+ "thumb": "thumbs/dried-orange-garland.jpg",
+ "blend": "blend/dried-orange-garland.blend"
+}

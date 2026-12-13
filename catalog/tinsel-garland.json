@@ -1,0 +1,18 @@
+{
+ "slug": "tinsel-garland",
+ "name": "Tinsel Garland",
+ "category": "Trees & Toppers",
+ "real_size": "7.5 cm (3 in) diameter strand, 1.9 m length shown, coiled to 59 x 54 cm",
+ "description": "Gold metallic foil tinsel garland: a twisted two-ply core with dense radiating foil strips, loosely coiled on the floor with the strips squashed flat underneath.",
+ "reference": "Common 3 in metallic foil tinsel garlands (e.g. 9 ft x 3 in unlit retail garlands)",
+ "dims_m": [
+  0.5924,
+  0.5306,
+  0.0672
+ ],
+ "tris": 134000,
+ "objects": 3,
+ "glb": "models/tinsel-garland.glb",
+ "thumb": "thumbs/tinsel-garland.jpg",
+ "blend": "blend/tinsel-garland.blend"
+}

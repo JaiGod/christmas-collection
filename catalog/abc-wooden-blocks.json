@@ -1,0 +1,18 @@
+{
+ "slug": "abc-wooden-blocks",
+ "name": "ABC Wooden Blocks",
+ "category": "Toys",
+ "real_size": "six 44.5 mm (1.75 in) cubes; stack approx. 140 mm wide x 133 mm tall",
+ "description": "A 3-2-1 stack of basswood alphabet blocks with raised, painted letters, numbers and pictures (star, heart, tree, bell, apple, house) inside recessed, framed faces, with softened, worn edges and visible end grain.",
+ "reference": "Classic embossed alphabet blocks (Uncle Goose classic ABC blocks: 1.75 in basswood cubes, framed faces with letters, numbers and pictures)",
+ "dims_m": [
+  0.1394,
+  0.0526,
+  0.1334
+ ],
+ "tris": 70054,
+ "objects": 6,
+ "glb": "models/abc-wooden-blocks.glb",
+ "thumb": "thumbs/abc-wooden-blocks.jpg",
+ "blend": "blend/abc-wooden-blocks.blend"
+}

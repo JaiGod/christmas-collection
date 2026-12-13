@@ -1,0 +1,18 @@
+{
+ "slug": "parol-star-lantern",
+ "name": "Parol Star Lantern",
+ "category": "Candles & Lights",
+ "real_size": "star 57 cm wide x 54 cm tall (30 cm centre to tip), 10 cm deep; 113 cm tall including tails and hanging loop",
+ "description": "Traditional Filipino parol: two five-stick split-bamboo pentagram frames lashed at the tips and spaced apart at the crossings, skinned in red and yellow papel de Hapon with a white star appliqu\u00e9, lit from inside, with two fringed tails.",
+ "reference": "Traditional bamboo-and-Japanese-paper parol (Pampanga/Manila home style, ~60 cm), two buntot tails on the lower points",
+ "dims_m": [
+  0.5951,
+  0.102,
+  1.1259
+ ],
+ "tris": 7410,
+ "objects": 82,
+ "glb": "models/parol-star-lantern.glb",
+ "thumb": "thumbs/parol-star-lantern.jpg",
+ "blend": "blend/parol-star-lantern.blend"
+}

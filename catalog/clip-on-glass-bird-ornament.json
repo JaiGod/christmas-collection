@@ -1,0 +1,18 @@
+{
+ "slug": "clip-on-glass-bird-ornament",
+ "name": "Clip-on Glass Bird Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "~178 mm long incl. spun-glass tail (glass body ~100 mm incl. beak), 33 mm body width (tail fan 84 mm), 54 mm tall incl. clip",
+ "description": "Mouth-blown, silvered Lauscha-style bird hand-painted red with a white belly, glitter-gold wings and painted eyes, a fanned spun-glass fibre tail and a stamped tin spring clip with coil spring.",
+ "reference": "Traditional Lauscha clip-on glass birds (Manufactum, Kaethe Wohlfahrt) and vintage West-German spun-glass-tail clip birds",
+ "dims_m": [
+  0.1776,
+  0.084,
+  0.0537
+ ],
+ "tris": 42244,
+ "objects": 23,
+ "glb": "models/clip-on-glass-bird-ornament.glb",
+ "thumb": "thumbs/clip-on-glass-bird-ornament.jpg",
+ "blend": "blend/clip-on-glass-bird-ornament.blend"
+}

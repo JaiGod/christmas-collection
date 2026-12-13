@@ -1,0 +1,18 @@
+{
+ "slug": "ceramic-house-tealight",
+ "name": "Ceramic House Tealight Holder",
+ "category": "Candles & Lights",
+ "real_size": "8.5 x 6.4 cm footprint, 11.4 cm to ridge (12.1 cm incl. chimney), 9.1 x 7.0 cm over the roof overhang; holds a 38 mm tealight",
+ "description": "One-piece glossy white glazed ceramic house with steep pitched roof and chimney, 3 mm roof overhang, cut-out arched door, cross-mullioned windows and a round gable window, unglazed open foot ring, placed over a lit tealight in an aluminium cup.",
+ "reference": "Scandinavian-style ceramic 'light house' tealight holders (approx. 9-12 cm tall); standard 38 x 16 mm tealight",
+ "dims_m": [
+  0.091,
+  0.07,
+  0.121
+ ],
+ "tris": 6356,
+ "objects": 5,
+ "glb": "models/ceramic-house-tealight.glb",
+ "thumb": "thumbs/ceramic-house-tealight.jpg",
+ "blend": "blend/ceramic-house-tealight.blend"
+}

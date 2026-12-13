@@ -1,0 +1,18 @@
+{
+ "slug": "letter-to-santa-mailbox",
+ "name": "Letters to Santa Mailbox",
+ "category": "Santa & Winter",
+ "real_size": "box 48 x 16.5 x 22 cm (T1 rural size), box floor 1.06 m above ground; 1.36 m tall overall with the flag raised",
+ "description": "Red steel rural mailbox on a painted 4x4 post with a support arm and brace, brass letter slot with an envelope half posted, raised signal flag, drop-down door with latch and hinge, and 'Letters to Santa' side lettering.",
+ "reference": "USPS T1 ('#1 standard') rural curbside mailbox dimensions and 41-45 in mounting height, 4x4 post with 2x6 arm",
+ "dims_m": [
+  0.5611,
+  0.184,
+  1.362
+ ],
+ "tris": 14134,
+ "objects": 39,
+ "glb": "models/letter-to-santa-mailbox.glb",
+ "thumb": "thumbs/letter-to-santa-mailbox.jpg",
+ "blend": "blend/letter-to-santa-mailbox.blend"
+}
