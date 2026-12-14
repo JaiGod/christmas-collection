@@ -1,0 +1,18 @@
+{
+ "slug": "chocolate-truffle-box",
+ "name": "Chocolate Truffle Box",
+ "category": "Sweets & Treats",
+ "real_size": "Box 152 x 116 x 28 mm; truffles 27-29 mm; lid 156 x 120 x 20 mm; overall 325 x 120 x 40 mm (with bow)",
+ "description": "A red rigid-paperboard gift box holding 12 truffles in brown fluted paper cups inside a gold card divider grid: cocoa-dusted, hazelnut-rolled, and dipped truffles with white or dark zig-zag drizzle. The lid lies beside it, wrapped with a crossed satin ribbon and bow.",
+ "reference": "Typical 12-piece chocolatier truffle box (3 x 4) with No. 6 fluted glassine candy cups",
+ "dims_m": [
+  0.3251,
+  0.1196,
+  0.0399
+ ],
+ "tris": 44880,
+ "objects": 59,
+ "glb": "models/chocolate-truffle-box.glb",
+ "thumb": "thumbs/chocolate-truffle-box.jpg",
+ "blend": "blend/chocolate-truffle-box.blend"
+}

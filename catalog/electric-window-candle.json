@@ -1,0 +1,18 @@
+{
+ "slug": "electric-window-candle",
+ "name": "Electric Window Candle",
+ "category": "Candles & Lights",
+ "real_size": "~238 mm tall: base 85 mm dia x 45 mm, sleeve 23 mm dia, C7 flame bulb 21 mm dia x 50 mm; ~0.3 m of cord shown",
+ "description": "A classic single electric window candle - weighted turned base in polished brass finish with a felt pad, ivory candle sleeve with soft moulded wax drips running from the rim, a glowing clear C7 flame-tip bulb in its E12 socket, and white cord leaving through a strain-relief grommet to an inline on/off switch and polarised plug.",
+ "reference": "Typical 9-inch single electric window candle (brass-finish base ~3.25 in, 7/8 in drip sleeve, 4 W C7 clear flame-tip candelabra bulb, white SPT-1 cord with feed-through switch)",
+ "dims_m": [
+  0.4075,
+  0.1032,
+  0.2385
+ ],
+ "tris": 18516,
+ "objects": 31,
+ "glb": "models/electric-window-candle.glb",
+ "thumb": "thumbs/electric-window-candle.jpg",
+ "blend": "blend/electric-window-candle.blend"
+}

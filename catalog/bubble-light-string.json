@@ -1,0 +1,18 @@
+{
+ "slug": "bubble-light-string",
+ "name": "Bubble Light String",
+ "category": "Candles & Lights",
+ "real_size": "Each light ~114 mm tall: glass vial 10 mm dia x 68 mm, plastic base 23 mm dia x 47 mm; sockets ~200 mm apart; ~1.1 m of wire",
+ "description": "Five vintage-style bubble lights - red, green, amber, blue and pink fluid in sealed glass vials with rising bubble columns and foam caps - standing upright in moulded ivory plastic bases with ribbed skirts, side spring clips and green twisted two-conductor wire laid in a gentle wave.",
+ "reference": "1940s-50s NOMA-style bubble lights: 3/8 in glass vial with ball tip, methylene-chloride fluid, wax/salt starter crystals at the bottom, C7 E12 candelabra bulb hidden in a 7/8 in plastic base, metal tree clip",
+ "dims_m": [
+  1.102,
+  0.1408,
+  0.1137
+ ],
+ "tris": 50076,
+ "objects": 217,
+ "glb": "models/bubble-light-string.glb",
+ "thumb": "thumbs/bubble-light-string.jpg",
+ "blend": "blend/bubble-light-string.blend"
+}

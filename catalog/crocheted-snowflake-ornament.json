@@ -1,0 +1,18 @@
+{
+ "slug": "crocheted-snowflake-ornament",
+ "name": "Crocheted Snowflake Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "~83 mm point to point (3.3 in), 72 mm flat to flat, ~2 mm thick; hanging loop adds ~55 mm (138 mm overall)",
+ "description": "Six-armed thread-crochet lace snowflake in starched white size-10 cotton: 12-dc centre ring, chain scallops, chain spines with picot-tipped side branches and tip picot clusters, plus a twisted cotton hanging loop. All stitches are modelled as actual thread.",
+ "reference": "Size-10 cotton thread-crochet snowflake patterns (Aunt Lydia's, Ravelry), blocked and starched",
+ "dims_m": [
+  0.0724,
+  0.1379,
+  0.002
+ ],
+ "tris": 56096,
+ "objects": 1,
+ "glb": "models/crocheted-snowflake-ornament.glb",
+ "thumb": "thumbs/crocheted-snowflake-ornament.jpg",
+ "blend": "blend/crocheted-snowflake-ornament.blend"
+}

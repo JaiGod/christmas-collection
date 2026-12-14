@@ -1,0 +1,18 @@
+{
+ "slug": "rolling-pin-dough",
+ "name": "Rolling Pin & Gingerbread Dough",
+ "category": "Sweets & Treats",
+ "real_size": "Board 508 x 406 x 19 mm; pin 457 mm long, 70 mm barrel; dough 6 mm thick",
+ "description": "Maple rolling pin with turned handles resting on a sheet of rolled gingerbread dough with gingerbread-man, star and tree cut-outs, the raw cut cookies beside it, all on a floured maple board.",
+ "reference": "18 in American rolling pin (2 3/4 in barrel), 1/4 in rolled gingerbread dough, 20x16 in maple pastry board",
+ "dims_m": [
+  0.508,
+  0.406,
+  0.0951
+ ],
+ "tris": 86966,
+ "objects": 8,
+ "glb": "models/rolling-pin-dough.glb",
+ "thumb": "thumbs/rolling-pin-dough.jpg",
+ "blend": "blend/rolling-pin-dough.blend"
+}

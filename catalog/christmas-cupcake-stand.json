@@ -1,0 +1,18 @@
+{
+ "slug": "christmas-cupcake-stand",
+ "name": "Christmas Cupcake Stand",
+ "category": "Sweets & Treats",
+ "real_size": "300 mm wide x 440 mm tall stand (incl. carry ring); cupcakes 62 mm wide x ~95 mm tall",
+ "description": "Three-tier gilt-rimmed porcelain cake stand on a silver rod with a carry ring, holding 15 cupcakes in foil liners: star-tip piped swirls with sprinkles and fondant holly, gold stars and peppermint toppers.",
+ "reference": "Standard 3-tier cupcake/afternoon-tea stand (centre rod, 12/9/6.5 in plates) and standard-size cupcakes in 2 in base pleated liners piped with a 1M open-star tip",
+ "dims_m": [
+  0.3006,
+  0.3006,
+  0.4393
+ ],
+ "tris": 130324,
+ "objects": 125,
+ "glb": "models/christmas-cupcake-stand.glb",
+ "thumb": "thumbs/christmas-cupcake-stand.jpg",
+ "blend": "blend/christmas-cupcake-stand.blend"
+}

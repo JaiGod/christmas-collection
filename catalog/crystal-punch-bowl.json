@@ -1,0 +1,18 @@
+{
+ "slug": "crystal-punch-bowl",
+ "name": "Crystal Punch Bowl",
+ "category": "Festive Table",
+ "real_size": "320 mm bowl diameter x 185 mm tall (about 51 cm across with cups hung); cups 73 mm x 65 mm",
+ "description": "Footed cut-glass punch bowl with diamond facets, filled with red cranberry punch, floating cranberries and orange wheels, a silver ladle resting over the rim, and eight faceted punch cups hanging from wire rim hooks.",
+ "reference": "Vintage pressed/cut-glass punch bowl sets (Anchor Hocking Wexford-style): 12-14 in bowl, 6 oz cups hung on clip-on rim hooks",
+ "dims_m": [
+  0.5093,
+  0.5093,
+  0.1952
+ ],
+ "tris": 103072,
+ "objects": 59,
+ "glb": "models/crystal-punch-bowl.glb",
+ "thumb": "thumbs/crystal-punch-bowl.jpg",
+ "blend": "blend/crystal-punch-bowl.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "piping-bag-icing",
+ "name": "Piping Bag & Royal Icing",
+ "category": "Sweets & Treats",
+ "real_size": "Parchment 500 x 320 mm sheet; bag 250 mm, #18 tip 19 x 32 mm; bowl 150 mm; cookies 80-90 mm",
+ "description": "Clear piping bag filled with royal icing, white plastic coupler ring and nickel-plated open-star tip, lying by a bowl of stiff-peak icing and sugar cookies: a flooded tree, a star mid-outline, a plain bell.",
+ "reference": "12 in disposable decorating bag + standard coupler + #18 open star tip; royal icing; rolled sugar cookies",
+ "dims_m": [
+  0.5,
+  0.32,
+  0.0854
+ ],
+ "tris": 79910,
+ "objects": 21,
+ "glb": "models/piping-bag-icing.glb",
+ "thumb": "thumbs/piping-bag-icing.jpg",
+ "blend": "blend/piping-bag-icing.blend"
+}

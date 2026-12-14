@@ -1,0 +1,18 @@
+{
+ "slug": "porch-welcome-sign",
+ "name": "Porch Leaner Sign",
+ "category": "Santa & Winter",
+ "real_size": "1.52 m (60 in) x 0.28 m board (two 1x6, 19 mm + 19 mm cleats); spray 0.41 m across, tips reach 1.56 m",
+ "description": "Vertical 5 ft porch leaner of two stained pine 1x6 boards on back cleats, hand-painted MERRY / stacked CHRISTMAS lettering, fir-sprig spray with pine cones, berries and a buffalo-check bow.",
+ "reference": "Typical farmhouse porch leaner sign: two 1x6 pine boards (0.75 x 5.5 in actual) x 60 in, 1x2 back cleats, stencilled lettering ~3.5 in tall, 2.5 in wired buffalo-check ribbon",
+ "dims_m": [
+  0.4087,
+  0.1313,
+  1.5615
+ ],
+ "tris": 35400,
+ "objects": 7,
+ "glb": "models/porch-welcome-sign.glb",
+ "thumb": "thumbs/porch-welcome-sign.jpg",
+ "blend": "blend/porch-welcome-sign.blend"
+}

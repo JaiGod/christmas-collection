@@ -1,0 +1,18 @@
+{
+ "slug": "front-door-with-wreath",
+ "name": "Front Door with Wreath",
+ "category": "Santa & Winter",
+ "real_size": "door 0.914 x 2.032 m (36 x 80 in) x 44 mm; with frame 1.04 m wide x 2.12 m tall; wreath 0.56 m (22 in)",
+ "description": "Red six-panel stile-and-rail front door in a white jamb with brickmould and oak sill, brass ring knocker, knob, deadbolt and kick plate, with a fir wreath on an over-the-door hanger.",
+ "reference": "Standard US exterior door: 36 x 80 in slab, 1-3/4 in thick, 4-9/16 in jamb, 2 in brickmould, 2-3/8 in lock backset at ~36 in height; 22 in fresh fir door wreath with 2.5 in velvet bow",
+ "dims_m": [
+  1.0444,
+  0.2419,
+  2.119
+ ],
+ "tris": 119950,
+ "objects": 9,
+ "glb": "models/front-door-with-wreath.glb",
+ "thumb": "thumbs/front-door-with-wreath.jpg",
+ "blend": "blend/front-door-with-wreath.blend"
+}

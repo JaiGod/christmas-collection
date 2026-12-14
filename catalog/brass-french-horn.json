@@ -1,0 +1,18 @@
+{
+ "slug": "brass-french-horn",
+ "name": "Brass French Horn with Bow",
+ "category": "Toys & Music",
+ "real_size": "approx. 440 mm wide x 310 mm deep x 445 mm tall standing on its 305 mm bell",
+ "description": "Lacquered brass French horn with coiled tubing, three rotary valves with finger keys, valve slides, mouthpiece and a 305 mm flared bell, tied with a red satin Christmas bow.",
+ "reference": "Standard single/double French horn: 12 mm bore, ~305 mm (12 in) bell, ~3.7 m of F tubing in a ~280 mm coil, rotary valves; bow from satin ribbon 22 mm wide",
+ "dims_m": [
+  0.4389,
+  0.3106,
+  0.4433
+ ],
+ "tris": 42884,
+ "objects": 42,
+ "glb": "models/brass-french-horn.glb",
+ "thumb": "thumbs/brass-french-horn.jpg",
+ "blend": "blend/brass-french-horn.blend"
+}

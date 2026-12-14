@@ -1,0 +1,18 @@
+{
+ "slug": "christmas-place-setting",
+ "name": "Christmas Place Setting",
+ "category": "Festive Table",
+ "real_size": "approx. 48 x 40 cm footprint; 330 mm charger, 270 mm dinner plate, 205 mm salad plate, 215 mm tall wine glass",
+ "description": "Formal holiday place setting: gold beaded charger, gilt-rimmed porcelain dinner and salad plates, red linen napkin pulled through a brass ring, silver salad fork, dinner fork, knife and soup spoon, and a glass of red wine.",
+ "reference": "Standard formal table-setting layout (forks left, knife blade-in and spoon right, glass above the knife); 13 in charger, 10.5 in dinner plate, 8 in salad plate, Old-English-style flatware proportions",
+ "dims_m": [
+  0.4795,
+  0.3855,
+  0.2151
+ ],
+ "tris": 80288,
+ "objects": 168,
+ "glb": "models/christmas-place-setting.glb",
+ "thumb": "thumbs/christmas-place-setting.jpg",
+ "blend": "blend/christmas-place-setting.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "ded-moroz-figurine",
+ "name": "Ded Moroz Figurine",
+ "category": "Santa & Winter",
+ "real_size": "approx. 18.5 cm to hat top, 22 cm to staff star, 8.2 cm base diameter",
+ "description": "Carved, painted wooden Grandfather Frost: ankle-length blue fur-trimmed shuba with silver snowflakes, sash belt, rounded boyar hat, waist-long beard, white mittens, felt valenki toes and a twisted silver staff topped with a star, on a turned wooden base.",
+ "reference": "Russian hand-carved Ded Moroz figurines in blue coat with staff, 18 cm (7 in) class",
+ "dims_m": [
+  0.0862,
+  0.0816,
+  0.2206
+ ],
+ "tris": 16346,
+ "objects": 36,
+ "glb": "models/ded-moroz-figurine.glb",
+ "thumb": "thumbs/ded-moroz-figurine.jpg",
+ "blend": "blend/ded-moroz-figurine.blend"
+}

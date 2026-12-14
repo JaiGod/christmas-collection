@@ -1,0 +1,18 @@
+{
+ "slug": "carol-music-stand",
+ "name": "Carol Music Stand",
+ "category": "Toys & Music",
+ "real_size": "approx. 1.25 m tall; desk 480 x 270 mm; tripod span ~560 mm; book 205 x 275 mm",
+ "description": "Black folding wire music stand with an open carol book of staff notation on its ledge and a small clip-on lantern with a warm LED candle.",
+ "reference": "Typical folding wire music stand (desk ~19 x 10.5 in, height range ~0.7-1.3 m, tripod base); hardback carol book ~8 x 11 in; mini hanging candle lantern ~5 x 5 x 10 cm",
+ "dims_m": [
+  0.6166,
+  0.442,
+  1.2477
+ ],
+ "tris": 5996,
+ "objects": 64,
+ "glb": "models/carol-music-stand.glb",
+ "thumb": "thumbs/carol-music-stand.jpg",
+ "blend": "blend/carol-music-stand.blend"
+}

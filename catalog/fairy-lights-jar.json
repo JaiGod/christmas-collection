@@ -1,0 +1,18 @@
+{
+ "slug": "fairy-lights-jar",
+ "name": "Fairy Lights Jar",
+ "category": "Candles & Lights",
+ "real_size": "Jar 76 mm dia x 133 mm (pint, regular mouth 70 mm band); 2 m copper-wire string, 20 LEDs at 100 mm; battery box 58 x 32 x 16 mm; ~150 mm overall",
+ "description": "A clear pint canning jar filled with loose coils of fine copper-wire fairy lights - twenty warm-white micro-LED beads glowing through the glass - closed with a flat lid and ribbed metal screw band, with the black 2xAA battery box and slide switch sitting on top.",
+ "reference": "Standard 16 oz regular-mouth mason (canning) jar, 2-piece 70 mm lid/band; typical 2 m / 20-LED copper wire 'fairy' or 'micro' string with 0.5 mm enamelled copper wire and a 2xAA battery box",
+ "dims_m": [
+  0.076,
+  0.076,
+  0.1535
+ ],
+ "tris": 41088,
+ "objects": 32,
+ "glb": "models/fairy-lights-jar.glb",
+ "thumb": "thumbs/fairy-lights-jar.jpg",
+ "blend": "blend/fairy-lights-jar.blend"
+}

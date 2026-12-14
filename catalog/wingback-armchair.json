@@ -1,0 +1,18 @@
+{
+ "slug": "wingback-armchair",
+ "name": "Red Velvet Wingback Armchair",
+ "category": "Home & Hearth",
+ "real_size": "approx. 81 cm wide (85 cm incl. draped throw) x 92 cm deep x 107 cm high; seat height 48 cm, arm height 64 cm",
+ "description": "Traditional wingback armchair in deep red velvet with a diamond button-tufted back, rolled scroll arms with piped front panels, sweeping wings and a piped loose seat cushion. Turned walnut front legs on brass cups and splayed square back legs. A red/green tartan wool throw is folded over the right arm with its fringe hanging down.",
+ "reference": "Classic English/Queen Anne wingback chairs such as Dunelm Oswald and Wayfair Beaumont 81 cm tufted wingback (~80 W x 86 D x 106 H cm, seat ~47 cm)",
+ "dims_m": [
+  0.8544,
+  0.9203,
+  1.0726
+ ],
+ "tris": 103036,
+ "objects": 103,
+ "glb": "models/wingback-armchair.glb",
+ "thumb": "thumbs/wingback-armchair.jpg",
+ "blend": "blend/wingback-armchair.blend"
+}

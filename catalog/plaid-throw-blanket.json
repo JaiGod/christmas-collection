@@ -1,0 +1,18 @@
+{
+ "slug": "plaid-throw-blanket",
+ "name": "Plaid Throw Blanket",
+ "category": "Home & Hearth",
+ "real_size": "unfolded 130 x 170 cm + 8 cm fringe; folded stack approx. 44 x 44 x 4.9 cm (52 cm deep incl. fringe)",
+ "description": "Brushed wool throw in a red tartan with dark-green blocks, black and gold overchecks, woven as a 2/2 twill. Folded in thirds then accordion-folded, with soft rounded folds and twisted fringes on both ends - one end draped over the front edge, the other lying on the surface.",
+ "reference": "Standard 130 x 170/180 cm tartan wool and lambswool throws (e.g. Scottish mill throws, Dunelm/Mango fringed check blankets); ~3 mm cloth, 6-9 cm twisted fringe",
+ "dims_m": [
+  0.5173,
+  0.4385,
+  0.0493
+ ],
+ "tris": 70156,
+ "objects": 81,
+ "glb": "models/plaid-throw-blanket.glb",
+ "thumb": "thumbs/plaid-throw-blanket.jpg",
+ "blend": "blend/plaid-throw-blanket.blend"
+}

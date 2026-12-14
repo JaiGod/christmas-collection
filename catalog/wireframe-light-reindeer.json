@@ -1,0 +1,18 @@
+{
+ "slug": "wireframe-light-reindeer",
+ "name": "Wire-Frame Light-Up Lawn Reindeer",
+ "category": "Santa & Winter",
+ "real_size": "1.32 m (52 in) tall to antler tips, 1.06 m nose-to-tail, 0.46 m across antlers (body 0.26 m wide)",
+ "description": "Standing 3D wire lawn reindeer: white steel-rod frame wrapped with a warm-white mini-light string, branching antlers, braced legs on foot bars with green U ground stakes and a plug lead.",
+ "reference": "Typical 48 in lighted standing wire yard reindeer (e.g. Northlight / Sienna 4 ft 3D wire reindeer): ~5 mm powder-coated steel frame, 100-150 count mini lights wrapped on the rods, ground stakes at the hooves",
+ "dims_m": [
+  1.2225,
+  0.4648,
+  1.3177
+ ],
+ "tris": 67616,
+ "objects": 4,
+ "glb": "models/wireframe-light-reindeer.glb",
+ "thumb": "thumbs/wireframe-light-reindeer.jpg",
+ "blend": "blend/wireframe-light-reindeer.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "dala-horse",
+ "name": "Dala Horse",
+ "category": "Folk Art & Traditions",
+ "real_size": "13 cm tall x 13.5 cm long x 3.3 cm thick",
+ "description": "Hand-carved pine Dalecarlian horse dipped in red and painted with the traditional kurbits saddle cloth and harness, varnished.",
+ "reference": "Nils Olsson / Grannas Olsson Nusn\u00e4s red Dala horse, 13 cm size (Skansen / Swedish Gift Store listings)",
+ "dims_m": [
+  0.1347,
+  0.0323,
+  0.1288
+ ],
+ "tris": 1068,
+ "objects": 1,
+ "glb": "models/dala-horse.glb",
+ "thumb": "thumbs/dala-horse.jpg",
+ "blend": "blend/dala-horse.blend"
+}

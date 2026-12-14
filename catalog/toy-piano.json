@@ -1,0 +1,18 @@
+{
+ "slug": "toy-piano",
+ "name": "Wooden Toy Piano",
+ "category": "Toys & Music",
+ "real_size": "440 mm wide x 268 mm deep x 512 mm tall (piano); bench 300 x 140 x 240 mm",
+ "description": "Child's 25-key wooden spinet toy piano in lacquered cherry with ivory and black keys, a folded-up key cover on brass hinges, turned legs and a matching bench.",
+ "reference": "Schoenhut-style 25-key traditional spinet toy piano with bench (approx. 20 x 10.5 x 20 in); two-octave C-C layout, 3-to-4-year-old scale keys (~26 mm white key pitch)",
+ "dims_m": [
+  0.46,
+  0.518,
+  0.512
+ ],
+ "tris": 7416,
+ "objects": 54,
+ "glb": "models/toy-piano.glb",
+ "thumb": "thumbs/toy-piano.jpg",
+ "blend": "blend/toy-piano.blend"
+}

@@ -1,0 +1,18 @@
+{
+ "slug": "star-pinata",
+ "name": "Seven-Point Star Pi\u00f1ata",
+ "category": "Folk Art & Traditions",
+ "real_size": "about 1 m across the points, 1.17 m tall including streamers and hanging cord",
+ "description": "Traditional posada star pi\u00f1ata: clay-pot core with seven cardboard cones, covered in fringed tissue-paper bands with long streamers at each point and a hanging cord.",
+ "reference": "Traditional Mexican 'pi\u00f1ata de 7 picos' (clay olla core ~30 cm, cones ~35 cm) used at Las Posadas",
+ "dims_m": [
+  0.9562,
+  1.0661,
+  1.1741
+ ],
+ "tris": 85798,
+ "objects": 24,
+ "glb": "models/star-pinata.glb",
+ "thumb": "thumbs/star-pinata.jpg",
+ "blend": "blend/star-pinata.blend"
+}

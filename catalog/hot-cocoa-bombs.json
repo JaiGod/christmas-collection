@@ -1,0 +1,18 @@
+{
+ "slug": "hot-cocoa-bombs",
+ "name": "Hot Cocoa Bombs",
+ "category": "Sweets & Treats",
+ "real_size": "Bombs 64 mm diameter; plate 254 mm diameter; overall height approx. 80 mm",
+ "description": "Three tempered-chocolate hot cocoa bombs with sealed equator seams, white-chocolate zig-zag drizzle and crushed candy cane, on a white stoneware plate. One is cracked open showing its 3 mm shell, cocoa mix and mini marshmallows, with shards and marshmallows spilled.",
+ "reference": "Standard 2.5 in (63 mm) hot cocoa bomb mold; homemade bombs with mini marshmallows and cocoa mix",
+ "dims_m": [
+  0.2544,
+  0.2544,
+  0.0741
+ ],
+ "tris": 58592,
+ "objects": 58,
+ "glb": "models/hot-cocoa-bombs.glb",
+ "thumb": "thumbs/hot-cocoa-bombs.jpg",
+ "blend": "blend/hot-cocoa-bombs.blend"
+}

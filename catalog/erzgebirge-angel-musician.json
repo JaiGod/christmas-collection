@@ -1,0 +1,18 @@
+{
+ "slug": "erzgebirge-angel-musician",
+ "name": "Erzgebirge Angel Musician with Candle",
+ "category": "Folk Art & Traditions",
+ "real_size": "approx. 9 cm to the hair top, 9.7 cm to the flame tip, 4.7 cm gown diameter",
+ "description": "Hand-turned and painted wooden angel: white bell gown with gold dot pattern and red hem band, flat fretsaw-cut green wings with white painted dots, curly gold hair, brass trumpet at the lips and a brass candle cup with a 10 mm mini candle in the other hand.",
+ "reference": "Traditional Erzgebirge (Gr\u00fcnhainichen-style) turned-wood angel musicians with candle holder, ~10-11 cm",
+ "dims_m": [
+  0.057,
+  0.0695,
+  0.0967
+ ],
+ "tris": 28132,
+ "objects": 101,
+ "glb": "models/erzgebirge-angel-musician.glb",
+ "thumb": "thumbs/erzgebirge-angel-musician.jpg",
+ "blend": "blend/erzgebirge-angel-musician.blend"
+}

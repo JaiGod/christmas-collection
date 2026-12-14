@@ -1,0 +1,18 @@
+{
+ "slug": "julbock-straw-goat",
+ "name": "Julbock Straw Goat",
+ "category": "Folk Art & Traditions",
+ "real_size": "31 cm tall x 33 cm long x 11 cm wide",
+ "description": "Traditional Swedish Yule goat made of bundled straw stalks, pinched and bound with red ribbon wraps, with swept-back horns and a red neck bow.",
+ "reference": "Classic 30 cm tabletop straw julbok (G\u00e4vle-goat style) sold in Scandinavian gift shops",
+ "dims_m": [
+  0.3269,
+  0.1109,
+  0.3106
+ ],
+ "tris": 83056,
+ "objects": 7,
+ "glb": "models/julbock-straw-goat.glb",
+ "thumb": "thumbs/julbock-straw-goat.jpg",
+ "blend": "blend/julbock-straw-goat.blend"
+}

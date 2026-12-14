@@ -1,0 +1,18 @@
+{
+ "slug": "glass-mushroom-clip-ornament",
+ "name": "Glass Mushroom Clip Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "56 mm tall incl. clip (glass toadstool 52 mm), 42 mm cap diameter, clip 40 mm long",
+ "description": "Blown-glass fly-agaric toadstool: red lacquered dome with raised white dots, cream gilled underside, white stem with ring and bulb, set in a crimped metal cup on a toothed tin spring clip.",
+ "reference": "Lauscha / German clip-on glass fly agaric ornaments (Kaethe Wohlfahrt, Bronner's, Kurt Adler)",
+ "dims_m": [
+  0.0458,
+  0.0424,
+  0.0564
+ ],
+ "tris": 30148,
+ "objects": 42,
+ "glb": "models/glass-mushroom-clip-ornament.glb",
+ "thumb": "thumbs/glass-mushroom-clip-ornament.jpg",
+ "blend": "blend/glass-mushroom-clip-ornament.blend"
+}

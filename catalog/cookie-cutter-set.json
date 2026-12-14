@@ -1,0 +1,18 @@
+{
+ "slug": "cookie-cutter-set",
+ "name": "Tin Cookie Cutter Set",
+ "category": "Sweets & Treats",
+ "real_size": "5 cutters, 92-115 mm tall shapes, 25 mm deep; set laid out ~330 x 250 mm",
+ "description": "Five tin-plated steel cutters (tree, star, gingerbread man, bell, stocking) with outward-rolled top bead, thin cutting edge and lapped spot-welded seam.",
+ "reference": "Classic tin-plate cookie cutters: 0.35 mm tinned steel, 1 in deep, rolled top edge, lap-welded joint",
+ "dims_m": [
+  0.311,
+  0.2356,
+  0.0243
+ ],
+ "tris": 123640,
+ "objects": 20,
+ "glb": "models/cookie-cutter-set.glb",
+ "thumb": "thumbs/cookie-cutter-set.jpg",
+ "blend": "blend/cookie-cutter-set.blend"
+}

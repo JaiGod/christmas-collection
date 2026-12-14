@@ -1,0 +1,18 @@
+{
+ "slug": "st-nicholas-figurine",
+ "name": "Saint Nicholas Figurine",
+ "category": "Santa & Winter",
+ "real_size": "approx. 20 cm to mitre tip, 20.8 cm to crozier top, 8.2 cm base diameter",
+ "description": "Carved, painted wooden bishop St Nicholas: white alb, red cope with gold orphrey borders and morse clasp, red mitre with gold circulus, cross and hanging lappets, gilded spiral crozier, long white beard and a tied burlap gift sack on a turned wooden base.",
+ "reference": "Traditional carved St Nicholas bishop figurines (mitre, crozier, cope), 18-20 cm class",
+ "dims_m": [
+  0.1092,
+  0.0816,
+  0.2075
+ ],
+ "tris": 27472,
+ "objects": 49,
+ "glb": "models/st-nicholas-figurine.glb",
+ "thumb": "thumbs/st-nicholas-figurine.jpg",
+ "blend": "blend/st-nicholas-figurine.blend"
+}

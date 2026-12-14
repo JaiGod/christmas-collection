@@ -1,0 +1,18 @@
+{
+ "slug": "blown-glass-santa-ornament",
+ "name": "Blown-Glass Santa Ornament",
+ "category": "Tree Ornaments",
+ "real_size": "127 mm tall incl. cap and hanger (5 in), 46 mm wide across the arms, 45 mm deep incl. held tree",
+ "description": "Mould-blown, silvered glass Father Christmas figural, hand-painted in lacquer: red hooded coat with white fur hem, placket and hood band, black belt with gold buckle, moulded glitter beard, holding a little green fir tree; crimped metal cap and wire loop on the hood tip.",
+ "reference": "Lauscha / Old-World Christmas mould-blown figural Santa ornaments (approx. 5 in / 127 mm)",
+ "dims_m": [
+  0.0457,
+  0.0452,
+  0.127
+ ],
+ "tris": 16146,
+ "objects": 25,
+ "glb": "models/blown-glass-santa-ornament.glb",
+ "thumb": "thumbs/blown-glass-santa-ornament.jpg",
+ "blend": "blend/blown-glass-santa-ornament.blend"
+}

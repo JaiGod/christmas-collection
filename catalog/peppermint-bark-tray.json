@@ -1,0 +1,18 @@
+{
+ "slug": "peppermint-bark-tray",
+ "name": "Peppermint Bark",
+ "category": "Sweets & Treats",
+ "real_size": "Bark slab approx. 22 x 16 cm, 10.5 mm thick (6 mm dark + 4.5 mm white); parchment 34 x 26 cm",
+ "description": "Hand-broken shards of layered peppermint bark - dark chocolate base, white chocolate top and crushed red, white and pink candy cane pressed in - spread on a sheet of baking parchment. Pan-cast outer edges are straight; broken edges are jagged and show both layers.",
+ "reference": "Layered dark/white chocolate peppermint bark set in a parchment-lined sheet pan and broken by hand",
+ "dims_m": [
+  0.34,
+  0.26,
+  0.0278
+ ],
+ "tris": 34180,
+ "objects": 26,
+ "glb": "models/peppermint-bark-tray.glb",
+ "thumb": "thumbs/peppermint-bark-tray.jpg",
+ "blend": "blend/peppermint-bark-tray.blend"
+}
